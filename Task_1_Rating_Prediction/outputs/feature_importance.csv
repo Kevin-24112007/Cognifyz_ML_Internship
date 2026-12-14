@@ -1,0 +1,1622 @@
+Feature,Importance
+num__Votes,0.5926148907022183
+cat__Country Code_1,0.0951571796511352
+num__Average Cost for two,0.02365528096368357
+cat__Country Code_30,0.022195458242039535
+num__Price range,0.017473809878464627
+cat__Has Online delivery_Yes,0.015786118688993586
+cat__City_New Delhi,0.013505506006218498
+cat__City_Noida,0.011748130045877226
+"cat__Cuisines_Pizza, Fast Food",0.009525249624507919
+"cat__Cuisines_North Indian, Chinese",0.009090928400372093
+"cat__Cuisines_North Indian, Mughlai, Chinese",0.006735554813493838
+cat__Country Code_216,0.005853634477747512
+"cat__Cuisines_South Indian, North Indian, Chinese",0.005403171306836273
+cat__Has Online delivery_No,0.004923603057410816
+cat__City_Gurgaon,0.0047745267927075475
+cat__Has Table booking_No,0.004226163609665368
+"cat__Cuisines_American, Fast Food, Salad, Healthy Food",0.004003178189537776
+cat__Cuisines_Chinese,0.003813977265998882
+"cat__Cuisines_Italian, Pizza, Fast Food",0.003791723206920799
+"cat__Cuisines_Italian, Pizza, Bakery",0.0034948949932092376
+"cat__Cuisines_Fast Food, Pizza",0.0034876004508086348
+"cat__Cuisines_American, Fast Food, Burger",0.003297696667441271
+"cat__Cuisines_North Indian, Chinese, Mughlai",0.0032629371951320815
+cat__Has Table booking_Yes,0.0032504090924994904
+"cat__Cuisines_Bakery, Fast Food",0.002605530510707474
+cat__City_Ghaziabad,0.002604040023711175
+"cat__Cuisines_North Indian, Mughlai",0.002429790738940071
+cat__City_Guwahati,0.0022863496100653273
+"cat__Cuisines_North Indian, Chinese, Sri Lankan",0.0022704031039164374
+"cat__Cuisines_Chinese, North Indian",0.002158602274958733
+cat__Cuisines_Modern Indian,0.0021562532281994406
+"cat__Cuisines_North Indian, Chinese, Fast Food",0.0021046721400885477
+"cat__Cuisines_Chinese, Seafood, Japanese",0.0019571550691572744
+"cat__Cuisines_Continental, European, North Indian",0.001853909437679596
+"cat__Cuisines_Bakery, Desserts",0.0018461036913920207
+cat__Cuisines_Ice Cream,0.0018430457519715152
+"cat__Cuisines_North Indian, Chinese, Italian, Continental",0.001838538044481044
+cat__City_Dalton,0.001805335716827323
+"cat__Cuisines_Fast Food, North Indian, South Indian",0.0017675117360812474
+"cat__Cuisines_American, Chinese, North Indian",0.0017567472104515643
+cat__Cuisines_Beverages,0.0017144526492404383
+"cat__Cuisines_North Indian, Continental, Chinese",0.0016570219384074933
+cat__City_Rio de Janeiro,0.001640159502641281
+"cat__Cuisines_Italian, Pizza",0.0015722450009520192
+cat__City_Auckland,0.0014866857472070356
+"cat__Cuisines_North Indian, South Indian, Chinese",0.00143812495154928
+cat__Cuisines_European,0.0014369275262221205
+"cat__Cuisines_North Indian, Fast Food, Italian, Asian",0.001392856386379923
+cat__Cuisines_Pizza,0.0013752406848535064
+"cat__Cuisines_Lucknowi, Mughlai",0.0013481481180532117
+"cat__Cuisines_American, Fast Food",0.0013328282530756556
+"cat__Cuisines_Chinese, Fast Food",0.0012630785765334583
+cat__Cuisines_Cafe,0.0012599878766366935
+cat__Cuisines_Fast Food,0.0012368269385475824
+"cat__Cuisines_Desserts, Ice Cream",0.0011778410040436005
+"cat__Cuisines_Gujarati, Rajasthani",0.001068291617499156
+cat__Cuisines_Italian,0.0010498842723311844
+"cat__Cuisines_North Indian, Chinese, South Indian, Street Food, Mithai",0.0010382328938898665
+"cat__Cuisines_American, Tex-Mex, Italian, Mexican, North Indian",0.0010160494159221715
+cat__Cuisines_Desserts,0.0009979264176211951
+"cat__Cuisines_Chinese, Thai, Asian",0.0009892537865045124
+"cat__Cuisines_Italian, Bakery, Continental",0.0009687530354581782
+"cat__Cuisines_Mexican, American, Healthy Food",0.0009619308309854468
+"cat__Cuisines_Fast Food, Burger",0.0009232209784992925
+"cat__Cuisines_North Indian, South Indian, Chinese, Fast Food",0.0009164892963671429
+"cat__Cuisines_Continental, North Indian, Mughlai, Chinese",0.0009135968102520725
+"cat__Cuisines_North Indian, Continental, Chinese, Mexican, Italian, Desserts",0.0009041294857990783
+"cat__Cuisines_Street Food, Fast Food",0.0008955390785061603
+"cat__Cuisines_Fast Food, Beverages",0.0008719668697880997
+"cat__Cuisines_Asian, Chinese",0.0008506059192088685
+cat__City_Coimbatore,0.0008422082533059991
+"cat__Cuisines_Ice Cream, Desserts",0.000839006186116785
+"cat__Cuisines_North Indian, South Indian, Chinese, Street Food, Fast Food, Mithai, Desserts",0.0008363883775387948
+cat__Cuisines_Bakery,0.000826277326808568
+"cat__Cuisines_Fast Food, North Indian, Chinese, Desserts, Ice Cream",0.0008000236654722662
+"cat__Cuisines_Biryani, North Indian",0.0007990603343098496
+cat__Cuisines_South Indian,0.0007947723258405918
+cat__City_Pretoria,0.0007871798301526785
+"cat__Cuisines_Cafe, North Indian, Chinese",0.0007783480069642319
+"cat__Cuisines_Fast Food, North Indian, Desserts, Ice Cream",0.0007685934330802119
+"cat__Cuisines_Fast Food, North Indian, Chinese",0.0007645686002281471
+cat__City_Bhopal,0.0007519848741828236
+"cat__Cuisines_American, Italian",0.000747215752440041
+"cat__Cuisines_North Indian, South Indian, Chinese, Street Food, Fast Food, Mithai",0.0007452274173330735
+cat__City_Davenport,0.0007420911633265552
+"cat__Cuisines_North Indian, South Indian",0.0007332265050647798
+cat__Cuisines_Asian,0.000725272684399054
+"cat__Cuisines_Seafood, American",0.0007181430229964555
+"cat__Cuisines_European, Mediterranean, North Indian",0.000713660522459122
+"cat__Cuisines_Chinese, North Indian, Mughlai",0.0007003966770765591
+"cat__Cuisines_Mughlai, North Indian",0.0006978889133914584
+"cat__Cuisines_Salad, Continental",0.0006966226287905691
+"cat__Cuisines_Pizza, Sandwich",0.000695465026137311
+"cat__Cuisines_North Indian, Chinese, Continental",0.0006817137758136135
+"cat__Cuisines_Tibetan, Chinese",0.0006407920327784434
+"cat__Cuisines_Seafood, Western",0.0006313486504380273
+"cat__Cuisines_Patisserie, Coffee and Tea",0.0006192617939321586
+cat__Country Code_208,0.0006160721078585142
+"cat__Cuisines_Tea, Fast Food",0.0006103146760872358
+cat__Country Code_148,0.000608438119032875
+"cat__Cuisines_Lebanese, Chinese, Fast Food",0.0006010148949244675
+cat__City_Faridabad,0.0005996723493940951
+"cat__Cuisines_Continental, North Indian, Chinese",0.0005954217815009479
+cat__City_Pensacola,0.0005921319935441353
+"cat__Cuisines_Finger Food, Continental, North Indian, Chinese",0.000562682622998816
+cat__Country Code_215,0.0005606644443206742
+"cat__Cuisines_North Indian, Chinese, Mughlai, Fast Food",0.0005056112897760435
+cat__City_Inner City,0.0004992374419280424
+"cat__Cuisines_North Indian, Chinese, Mediterranean",0.0004969341204076609
+"cat__Cuisines_Continental, Healthy Food",0.000491685351439801
+"cat__Cuisines_Mithai, Street Food, South Indian, Chinese, North Indian",0.000488051734276942
+cat__City_Mysore,0.00048796499218443836
+"cat__Cuisines_Italian, Continental, North Indian, Chinese",0.00048295423758479923
+"cat__Cuisines_Persian, Arabian, Lebanese, North Indian",0.00047585933311747905
+"cat__Cuisines_Continental, American, Italian, North Indian, Chinese, Cafe",0.0004757436281318357
+cat__City_Nashik,0.0004638459531295937
+"cat__Cuisines_Continental, Italian, North Indian",0.00044838469717913893
+cat__City_Varanasi,0.0004472446289511997
+"cat__Cuisines_Continental, Chinese, Thai",0.0004379834134096831
+"cat__Cuisines_North Indian, Chinese, Thai",0.00043437658263825924
+"cat__Cuisines_Chinese, Mughlai, North Indian",0.0004321169494172799
+cat__Cuisines_Continental,0.0004313897841142288
+"cat__Cuisines_Continental, North Indian, Chinese, Mughlai, Asian",0.000428263418908927
+"cat__Cuisines_North Indian, Italian, Fast Food",0.00042539664131695487
+"cat__Cuisines_North Indian, South Indian, Chinese, Street Food, Fast Food",0.00042178965637845695
+"cat__Cuisines_Mithai, Street Food, North Indian",0.00041658237666832433
+"cat__Cuisines_Cafe, Fast Food",0.00040083225949789117
+"cat__Cuisines_Cafe, Continental, Italian, Mexican, Chinese, American",0.0003956147726657597
+"cat__Cuisines_South Indian, Chinese",0.0003870961753431459
+"cat__Cuisines_Indian, Mediterranean, Middle Eastern",0.0003713799297919942
+cat__City_Amritsar,0.00036153896548856486
+"cat__Cuisines_American, Bar Food, Sandwich",0.0003599018413019079
+"cat__Cuisines_North Indian, Mediterranean, Chinese",0.0003551386036236572
+cat__City_Vadodara,0.00035158524925938664
+"cat__Cuisines_Continental, Seafood, North Indian, Asian",0.0003478908770191513
+"cat__Cuisines_Mithai, Street Food",0.00034653627404981354
+"cat__Cuisines_Finger Food, North Indian, Continental, Italian, Mediterranean",0.000344493119412208
+"cat__Cuisines_Breakfast, Burger",0.0003430305599227334
+"cat__Cuisines_Modern Indian, North Indian",0.0003367179244728987
+"cat__Cuisines_North Indian, Italian, Continental, Chinese",0.00033397649904212776
+cat__Cuisines_Latin American,0.00033115925018940747
+cat__Cuisines_Street Food,0.00032806109007851825
+cat__City_Tampa Bay,0.0003188466244035585
+"cat__Cuisines_Asian, Burmese",0.00031628830841643276
+"cat__Cuisines_Asian, Thai, Chinese",0.00031544875755191103
+"cat__Cuisines_Thai, Chinese",0.0003124743134124673
+cat__Cuisines_American,0.00031161552713830344
+cat__City_Vernonia,0.0003096282227212132
+cat__City_Valdosta,0.00030833333222893847
+"cat__Cuisines_Continental, Fast Food, Tea",0.0003052961895828425
+cat__City_Puducherry,0.0003052107154049496
+cat__Country Code_162,0.000304944811884487
+cat__City_Gainesville,0.0003030074961767566
+"cat__Cuisines_American, Asian, European, Seafood",0.00030237258599490806
+cat__City_Mumbai,0.0003014998695332063
+"cat__Cuisines_Continental, Chinese, North Indian",0.000300852371601653
+"cat__Cuisines_Cafe, Italian, Desserts, Fast Food, Chinese, Tea",0.00030075662657120486
+"cat__Cuisines_Cafe, Continental, Chinese, Italian",0.0002984710042382367
+"cat__Cuisines_American, Breakfast, Desserts",0.0002972430938122913
+"cat__Cuisines_North Indian, Continental, Chinese, Fast Food",0.0002955057640595662
+"cat__Cuisines_Continental, Mexican",0.0002946444529032289
+"cat__Cuisines_Asian Fusion, Pub Food, Fusion, Asian, Filipino, Malaysian, Thai",0.0002927627317579532
+"cat__Cuisines_Italian, Continental, European, Cafe",0.00029146132051712604
+"cat__Cuisines_Asian, Chinese, Thai",0.0002881883140736495
+"cat__Cuisines_Cafe, Korean, Desserts",0.00028456391770150674
+"cat__Cuisines_North Indian, Chinese, Continental, Pizza",0.0002824347763028756
+"cat__Cuisines_Lebanese, Arabian",0.00027878090638320396
+"cat__Cuisines_Italian, Continental, Goan",0.00027636091014717596
+cat__Cuisines_Finger Food,0.0002712172244670313
+cat__City_Dubuque,0.00026441546422528256
+cat__Cuisines_Seafood,0.0002604354853583857
+cat__City_Sharjah,0.00025949423951228374
+cat__Cuisines_Burger,0.0002569842505882831
+"cat__Cuisines_North Indian, European, Chinese",0.0002511270596917009
+cat__Cuisines_World Cuisine,0.00024530314828888366
+cat__City_Patna,0.00024169243646966334
+"cat__Cuisines_American, Finger Food",0.0002414771187923854
+"cat__Cuisines_Continental, North Indian, Chinese, Cafe",0.0002411299953144927
+cat__City_Doha,0.0002378697195518439
+"cat__Cuisines_North Indian, Chinese, Street Food, Fast Food",0.0002366960202787053
+"cat__Cuisines_North Indian, Italian, Continental",0.0002348668785531487
+"cat__Cuisines_American, Coffee and Tea",0.000230661546233115
+"cat__Cuisines_American, Grill",0.0002237771775741276
+"cat__Cuisines_South Indian, North Indian",0.00021909501765413807
+"cat__Cuisines_Continental, American, Asian, North Indian",0.00021337037734371785
+cat__Cuisines_Steak,0.00020729934163413646
+"cat__Cuisines_Finger Food, American, Continental, North Indian, Italian",0.00019330011975642533
+"cat__Cuisines_Southern, Cajun, Soul Food",0.00018032325717939402
+"cat__Cuisines_Desserts, Street Food",0.00018020433299459706
+cat__City_Sandton,0.00017972378810660595
+"cat__Cuisines_Breakfast, Diner",0.00017551463698856583
+"cat__Cuisines_Brazilian, Grill",0.00017344667050731903
+"cat__Cuisines_Mexican, American, Italian",0.00017008392893627558
+cat__City_Flaxton,0.00016997773709706581
+cat__City_Savannah,0.00016843639378604565
+"cat__Cuisines_Peranakan, Indonesian",0.00016462734827906345
+"cat__Cuisines_American, Burger, Grill",0.00016196354113575005
+"cat__Cuisines_Singaporean, Chinese, Seafood, Malay, Indian",0.00016056206069826485
+"cat__Cuisines_American, Mexican",0.00015889838855246132
+"cat__Cuisines_Malaysian, North Indian, Sri Lankan",0.00015452521554300126
+"cat__Cuisines_Mithai, North Indian",0.00015430843334251872
+cat__Cuisines_Healthy Food,0.00014586682200457707
+cat__City_S��o Paulo,0.00014272183173239192
+"cat__Cuisines_Sunda, Indonesian",0.00014081122365628424
+cat__Cuisines_Mithai,0.00013931986615255343
+"cat__Cuisines_North Indian, Fast Food, Chinese",0.00013923913271306052
+"cat__Cuisines_Latin American, Mexican",0.0001378394767121837
+"cat__Cuisines_Continental, North Indian, American, Italian, Mexican",0.00013491673155889894
+"cat__Cuisines_Italian, Pizza, Sandwich",0.00013142714973573985
+cat__City_London,0.00012885824421617485
+"cat__Cuisines_Fast Food, French",0.00012808369514383087
+"cat__Cuisines_Continental, North Indian",0.00010927140241976941
+"cat__Cuisines_Contemporary, Sushi, Grill, Italian, Steak",0.00010707677107845439
+cat__Cuisines_North Indian,0.00010630277314362533
+"cat__Cuisines_Indian, South Indian",0.00010210753758278996
+"cat__Cuisines_American, Seafood, Steak",9.943095866440925e-05
+cat__Cuisines_Indian,9.86088710398018e-05
+"cat__Cuisines_Street Food, Mithai, South Indian, North Indian, Chinese",9.805134092621651e-05
+cat__Cuisines_Maharashtrian,9.514788782158185e-05
+"cat__Cuisines_Fast Food, American",9.51478878211395e-05
+"cat__Cuisines_Fast Food, Street Food",9.195436507632116e-05
+"cat__Cuisines_Beverages, International",8.973210402776659e-05
+"cat__Cuisines_Italian, Mediterranean, Pizza",8.920114483259573e-05
+"cat__Cuisines_Finger Food, Continental, North Indian, Italian, Chinese",8.8105190595571e-05
+"cat__Cuisines_Mughlai, Biryani",8.794173236884365e-05
+"cat__Cuisines_North Indian, Chinese, Continental, Thai",8.57431890594958e-05
+cat__Cuisines_Bar Food,8.155852016524643e-05
+"cat__Cuisines_American, Bakery, European, Burger, Fusion",8.155533241803696e-05
+cat__City_Bangalore,8.028103034908819e-05
+"cat__Cuisines_Sushi, Japanese",7.743154933362084e-05
+cat__City_Columbus,7.638701816964079e-05
+cat__City_Orlando,7.495373975498832e-05
+cat__City_Rest of Hawaii,7.443752942605224e-05
+cat__City_Dubai,6.523310217714487e-05
+"cat__Cuisines_South Indian, Chinese, North Indian",6.424606264708927e-05
+cat__Cuisines_Kebab,6.42460626470774e-05
+"cat__Cuisines_French, Continental, North Indian",6.194523946717713e-05
+"cat__Cuisines_Italian, French, Bakery, Cafe",6.175463873002569e-05
+cat__City_Macon,5.53310864783986e-05
+"cat__Cuisines_North Indian, Fast Food, Chinese, Japanese, Asian, Italian",5.352068689939477e-05
+"cat__Cuisines_American, Southern",5.0918986841883766e-05
+"cat__Cuisines_Breakfast, Spanish, Tapas",5.017564396815074e-05
+"cat__Cuisines_Japanese, Sushi, Thai",5.017564396806887e-05
+"cat__Cuisines_International, Indian",4.8565067742018795e-05
+"cat__Cuisines_International, Mediterranean, Sandwich",4.4972243852986126e-05
+"cat__Cuisines_International, Pizza",3.9644953258830794e-05
+"cat__Cuisines_French, Brazilian, Beverages",3.568045793293161e-05
+"cat__Cuisines_Continental, North Indian, European, Finger Food",3.568045793292632e-05
+"cat__Cuisines_Chinese, Thai",3.5196158787926404e-05
+"cat__Cuisines_Desserts, Sandwich",3.4689334101518206e-05
+"cat__Cuisines_Sandwich, Seafood, Cajun",3.468933410143634e-05
+"cat__Cuisines_Cafe, Continental, Fast Food",3.345042931212338e-05
+"cat__Cuisines_Cafe, American",3.0972619733043225e-05
+cat__City_Des Moines,3.08773193650069e-05
+"cat__Cuisines_American, Bar Food",3.0353167338776274e-05
+"cat__Cuisines_American, BBQ, Seafood",2.978136512835583e-05
+"cat__Cuisines_Brazilian, Bar Food, Beverages",2.54860413806892e-05
+"cat__Cuisines_Desserts, Cafe",2.5486041380681277e-05
+cat__Cuisines_Unknown,2.4158643392088665e-05
+"cat__Cuisines_American, Tex-Mex",2.2300286208086212e-05
+"cat__Cuisines_Mughlai, North Indian, Chinese",2.2081173077917576e-05
+"cat__Cuisines_Chinese, Japanese, Thai",2.1679697203596346e-05
+"cat__Cuisines_European, Sushi, Italian",2.1415354214051154e-05
+"cat__Cuisines_Desserts, Beverages",2.0018233162935865e-05
+"cat__Cuisines_Breakfast, Diner, Sandwich",1.9822476629419358e-05
+cat__City_Ludhiana,1.982247662940351e-05
+cat__City_Allahabad,1.9822476629395593e-05
+"cat__Cuisines_South Indian, Seafood, Kerala",1.821190040326233e-05
+cat__Cuisines_Mughlai,1.6055694008227092e-05
+"cat__Cuisines_North Indian, European, South Indian",1.585798130355582e-05
+cat__Cuisines_Japanese,1.5857981303501684e-05
+"cat__Cuisines_North Indian, Italian, Chinese, Fast Food",1.5486309866739486e-05
+cat__Cuisines_Mediterranean,1.4866857472053954e-05
+"cat__Cuisines_Burger, Bar Food",1.4866857472049995e-05
+"cat__Cuisines_Burger, Desserts, Fast Food",1.4866857472046033e-05
+"cat__Cuisines_North Indian, Chinese, Street Food",1.3424952535721034e-05
+cat__Cuisines_Turkish,1.338017172484407e-05
+"cat__Cuisines_North Indian, Fast Food, South Indian",1.2810142543825304e-05
+"cat__Cuisines_North Indian, South Indian, Fast Food, Street Food, Mithai",1.2002147394646367e-05
+"cat__Cuisines_French, Mediterranean, European",1.1150143104043767e-05
+cat__City_Kanpur,1.1150143104038485e-05
+"cat__Cuisines_Burger, Desserts, Sandwich",1.0324206577791992e-05
+"cat__Cuisines_Seafood, Sushi",9.291785920028109e-06
+"cat__Cuisines_Healthy Food, Salad",5.575071552020564e-06
+"cat__Cuisines_American, Southern, Southwestern",5.575071552020564e-06
+"cat__Cuisines_Cafe, Spanish, Turkish, Greek",4.9556191573601215e-06
+"cat__Cuisines_Peruvian, Latin American",4.955619157353519e-06
+"cat__Cuisines_American, Breakfast, Burger",4.955619157350878e-06
+"cat__Cuisines_North Indian, Continental, Lebanese",4.955619157349558e-06
+cat__City_Wellington City,4.955619157349558e-06
+cat__Cuisines_Sushi,4.955619157348237e-06
+cat__Cuisines_Thai,4.955619157344276e-06
+cat__Cuisines_Mexican,4.955619157341635e-06
+"cat__Cuisines_American, Breakfast",4.778632758869487e-06
+"cat__Cuisines_Continental, Chinese",4.561422178945362e-06
+"cat__Cuisines_Japanese, Sushi",3.9644953260919735e-06
+"cat__Cuisines_Continental, Juices, Cafe, Desserts, Salad, Italian",3.7167143680339554e-06
+"cat__Cuisines_North Indian, South Indian, Fast Food",3.716714368026033e-06
+"cat__Cuisines_Chinese, North Indian, Fast Food",3.7167143680128287e-06
+"cat__Cuisines_Continental, North Indian, Italian, Chinese",3.7167143680128287e-06
+"cat__Cuisines_Cafe, American, Italian, Filipino",3.7167143680128287e-06
+cat__Cuisines_French,3.7167143680088675e-06
+"cat__Cuisines_Mexican, Tex-Mex",3.716714368007547e-06
+"cat__Cuisines_Japanese, French",3.3450429312044155e-06
+"cat__Cuisines_European, Contemporary",9.929725325527994e-16
+"cat__Cuisines_Brazilian, Bar Food",2.376795955578509e-17
+"cat__Cuisines_Gourmet Fast Food, Burger",7.922653185261697e-18
+"cat__Cuisines_Chinese, Tibetan",5.281768790174465e-18
+cat__City_Ranchi,5.281768790174465e-18
+"cat__Cuisines_Pizza, Italian",5.281768790174465e-18
+"cat__Cuisines_Asian, Chinese, Tibetan",0.0
+"cat__Cuisines_Asian, Chinese, Thai, Vietnamese",0.0
+"cat__Cuisines_Asian, Chinese, Thai, Malaysian, Indonesian, Burmese",0.0
+"cat__Cuisines_Asian, Chinese, Thai, Japanese",0.0
+"cat__Cuisines_Asian, Chinese, Japanese",0.0
+cat__Cuisines_Australian,0.0
+"cat__Cuisines_Assamese, Chinese",0.0
+"cat__Cuisines_Asian, Vietnamese",0.0
+"cat__Cuisines_Asian, Vegetarian, Vietnamese, Bubble Tea",0.0
+"cat__Cuisines_Asian, Vegetarian, Vietnamese",0.0
+"cat__Cuisines_Asian, Thai, Vegetarian",0.0
+"cat__Cuisines_Asian, Thai, Chinese, North Indian",0.0
+"cat__Cuisines_Asian, Thai",0.0
+"cat__Cuisines_Asian, Sushi, Vegetarian",0.0
+"cat__Cuisines_Asian, Sushi, Tapas",0.0
+"cat__Cuisines_Asian, Sushi, Seafood",0.0
+"cat__Cuisines_Asian, Sushi",0.0
+"cat__Cuisines_Asian, Seafood",0.0
+"cat__Cuisines_Asian, North Indian, Japanese",0.0
+"cat__Cuisines_Asian, North Indian, Continental",0.0
+"cat__Cuisines_Asian, North Indian",0.0
+"cat__Cuisines_Bakery, Chinese, Fast Food",0.0
+"cat__Cuisines_Bakery, Chinese",0.0
+"cat__Cuisines_Bakery, Cafe, Fast Food",0.0
+"cat__Cuisines_Bakery, Cafe",0.0
+"cat__Cuisines_Bakery, Beverages, Fast Food",0.0
+"cat__Cuisines_Bakery, Beverages",0.0
+"cat__Cuisines_Bakery, Arabian, Middle Eastern",0.0
+"cat__Cuisines_BBQ, Southern",0.0
+"cat__Cuisines_BBQ, Sandwich",0.0
+"cat__Cuisines_BBQ, Grill, Brazilian",0.0
+"cat__Cuisines_BBQ, Caribbean, Seafood",0.0
+"cat__Cuisines_BBQ, Caribbean, Cajun",0.0
+"cat__Cuisines_BBQ, Burger, Seafood",0.0
+"cat__Cuisines_BBQ, Burger, Desserts",0.0
+"cat__Cuisines_BBQ, Breakfast, Southern",0.0
+cat__Cuisines_BBQ,0.0
+"cat__Cuisines_Bakery, Italian, Chinese, Mexican",0.0
+"cat__Cuisines_Bakery, French",0.0
+"cat__Cuisines_Bakery, Fast Food, Street Food",0.0
+"cat__Cuisines_Bakery, Fast Food, Pizza",0.0
+"cat__Cuisines_Bakery, Fast Food, Desserts",0.0
+"cat__Cuisines_Bakery, Fast Food, Chinese",0.0
+"cat__Cuisines_Bakery, Desserts, North Indian, Bengali, South Indian",0.0
+"cat__Cuisines_Bakery, Desserts, Ice Cream",0.0
+"cat__Cuisines_Bakery, Desserts, Fast Food, Street Food, Chinese, Beverages",0.0
+"cat__Cuisines_Bakery, Desserts, Fast Food, North Indian",0.0
+"cat__Cuisines_Bakery, Desserts, Fast Food, Beverages",0.0
+"cat__Cuisines_Bakery, Desserts, Fast Food",0.0
+"cat__Cuisines_Bakery, Desserts, Chinese, Fast Food",0.0
+"cat__Cuisines_Bakery, Desserts, Cafe",0.0
+"cat__Cuisines_Bakery, Desserts, Beverages",0.0
+"cat__Cuisines_Bakery, Desserts, Bakery",0.0
+"cat__Cuisines_American, Sandwich, Salad",0.0
+"cat__Cuisines_American, Pizza, Bar Food",0.0
+"cat__Cuisines_American, Pizza",0.0
+"cat__Cuisines_American, North Indian, Thai, Continental",0.0
+"cat__Cuisines_American, North Indian, European, Asian",0.0
+"cat__Cuisines_American, Mexican, Finger Food",0.0
+"cat__Cuisines_American, Mexican, Burger",0.0
+"cat__Cuisines_American, Japanese, Sushi",0.0
+"cat__Cuisines_American, Italian, Seafood",0.0
+"cat__Cuisines_American, Italian, Pizza",0.0
+"cat__Cuisines_American, Italian, North Indian, European, Thai",0.0
+"cat__Cuisines_American, Italian, North Indian, Chinese, Lebanese",0.0
+"cat__Cuisines_American, Italian, Mughlai, North Indian",0.0
+"cat__Cuisines_American, Italian, Chinese, North Indian, Cafe",0.0
+"cat__Cuisines_Bakery, Mithai",0.0
+"cat__Cuisines_Bakery, Italian, Fast Food, Chinese, Continental",0.0
+"cat__Cuisines_Beverages, Bar Food, Fast Food",0.0
+"cat__Cuisines_Bengali, South Indian, North Indian, Mughlai",0.0
+"cat__Cuisines_Bengali, Seafood",0.0
+"cat__Cuisines_Bengali, North Indian, Chinese",0.0
+"cat__Cuisines_Bengali, North Indian",0.0
+"cat__Cuisines_Bengali, Fast Food",0.0
+cat__Cuisines_Bengali,0.0
+"cat__Cuisines_Bar Food, Steak",0.0
+"cat__Cuisines_Bar Food, Seafood, Vegetarian",0.0
+"cat__Cuisines_Bar Food, Sandwich, Seafood",0.0
+"cat__Cuisines_Bar Food, Modern Australian",0.0
+"cat__Cuisines_Bar Food, Brazilian",0.0
+"cat__Cuisines_Bakery, Street Food",0.0
+"cat__Cuisines_Bakery, Mithai, Fast Food",0.0
+"cat__Cuisines_American, Sandwich, Seafood",0.0
+"cat__Cuisines_Biryani, North Indian, Mughlai",0.0
+"cat__Cuisines_Biryani, North Indian, Hyderabadi",0.0
+"cat__Cuisines_Biryani, North Indian, Fast Food",0.0
+"cat__Cuisines_Biryani, Mughlai",0.0
+"cat__Cuisines_Biryani, Kerala",0.0
+"cat__Cuisines_Biryani, Hyderabadi",0.0
+cat__Cuisines_Biryani,0.0
+"cat__Cuisines_Bihari, Lucknowi, North Indian",0.0
+cat__Cuisines_Bihari,0.0
+"cat__Cuisines_Beverages, Street Food",0.0
+"cat__Cuisines_Beverages, Salad, Beverages",0.0
+"cat__Cuisines_Beverages, Juices",0.0
+"cat__Cuisines_Beverages, Ice Cream",0.0
+"cat__Cuisines_Beverages, Fast Food",0.0
+"cat__Cuisines_Beverages, Desserts",0.0
+"cat__Cuisines_Breakfast, Pizza",0.0
+"cat__Cuisines_Breakfast, Modern Australian",0.0
+"cat__Cuisines_Breakfast, Mexican, Southwestern",0.0
+"cat__Cuisines_Breakfast, Diner, Southern",0.0
+"cat__Cuisines_Breakfast, Coffee and Tea",0.0
+"cat__Cuisines_Breakfast, Cajun",0.0
+"cat__Cuisines_Breakfast, Burger, Sandwich",0.0
+cat__Cuisines_Breakfast,0.0
+"cat__Cuisines_Brazilian, Steak",0.0
+"cat__Cuisines_Brazilian, Seafood",0.0
+"cat__Cuisines_Brazilian, Italian",0.0
+"cat__Cuisines_Brazilian, Healthy Food, Juices, Pizza",0.0
+cat__Cuisines_Brazilian,0.0
+"cat__Cuisines_Burger, Bar Food, Steak",0.0
+"cat__Cuisines_Burger, American, Grill",0.0
+"cat__Cuisines_Burger, American, Fast Food, Italian, Pizza",0.0
+"cat__Cuisines_Burger, American, Fast Food",0.0
+"cat__Cuisines_Burger, American, Beverages",0.0
+"cat__Cuisines_Burger, American",0.0
+"cat__Cuisines_British, Steak",0.0
+"cat__Cuisines_British, French",0.0
+"cat__Cuisines_British, Contemporary",0.0
+"cat__Cuisines_British, Chinese, Italian",0.0
+"cat__Cuisines_British, Burger, Cafe",0.0
+"cat__Cuisines_British, Bar Food, Sandwich",0.0
+cat__Cuisines_British,0.0
+"cat__Cuisines_Breakfast, Sandwich",0.0
+"cat__Cuisines_Burger, Pizza",0.0
+"cat__Cuisines_Burger, Juices, Finger Food",0.0
+"cat__Cuisines_Burger, Izgara",0.0
+"cat__Cuisines_Burger, Grill",0.0
+"cat__Cuisines_Burger, Greek, Sandwich",0.0
+"cat__Cuisines_Burger, Fast Food, Grill",0.0
+"cat__Cuisines_Burger, Fast Food, Chinese, Bakery",0.0
+"cat__Cuisines_Burger, Fast Food, Chinese",0.0
+"cat__Cuisines_Burger, Fast Food",0.0
+"cat__Cuisines_Burger, Desserts, Vegetarian",0.0
+"cat__Cuisines_Burger, Desserts, Bar Food",0.0
+"cat__Cuisines_Burger, Desserts",0.0
+"cat__Cuisines_Burger, Coffee and Tea, Modern Australian",0.0
+"cat__Cuisines_Burger, Bar Food, Vegetarian",0.0
+"cat__Cuisines_Cafe, American, Mexican, Italian, Thai",0.0
+"cat__Cuisines_Cafe, American, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Cafe, American, Italian, Continental",0.0
+"cat__Cuisines_Cafe, American, Desserts, Italian, Bakery",0.0
+"cat__Cuisines_Cafe, American, Continental, Nepalese",0.0
+"cat__Cuisines_Cafe, American, Continental, Armenian, Fast Food",0.0
+"cat__Cuisines_Burmese, Chinese, Thai",0.0
+"cat__Cuisines_Burmese, Chinese, Japanese, Malaysian, Thai",0.0
+"cat__Cuisines_Burger, Steak, Seafood",0.0
+"cat__Cuisines_Burger, Seafood, Steak",0.0
+"cat__Cuisines_Burger, Seafood",0.0
+"cat__Cuisines_Burger, Sandwich, Seafood",0.0
+"cat__Cuisines_Burger, Pizza, Sandwich",0.0
+"cat__Cuisines_Burger, Pizza, Biryani",0.0
+"cat__Cuisines_Cafe, Chinese, Fast Food",0.0
+"cat__Cuisines_Cafe, Chinese, Continental, Italian, Desserts, Beverages",0.0
+"cat__Cuisines_Cafe, Chinese",0.0
+"cat__Cuisines_Cafe, Charcoal Grill, Steak",0.0
+"cat__Cuisines_Cafe, Burger, Tapas, South African, European, Grill",0.0
+"cat__Cuisines_Cafe, Burger",0.0
+"cat__Cuisines_Cafe, Beverages",0.0
+"cat__Cuisines_Cafe, Belgian",0.0
+"cat__Cuisines_Cafe, Bakery, Parsi",0.0
+"cat__Cuisines_Cafe, Bakery, Italian",0.0
+"cat__Cuisines_Cafe, Bakery, Fast Food",0.0
+"cat__Cuisines_Cafe, Bakery, Desserts",0.0
+"cat__Cuisines_Cafe, Bakery",0.0
+"cat__Cuisines_Cafe, Australian",0.0
+"cat__Cuisines_Cafe, Asian, Italian, North Indian",0.0
+"cat__Cuisines_Cafe, American, Tea",0.0
+"cat__Cuisines_Cafe, Continental, Italian, Bakery",0.0
+"cat__Cuisines_Cafe, Continental, Italian",0.0
+"cat__Cuisines_Cafe, Continental, Fast Food, Italian",0.0
+"cat__Cuisines_Cafe, Continental, European, Beverages",0.0
+"cat__Cuisines_Cafe, Continental, Desserts, Ice Cream, Italian, Beverages",0.0
+"cat__Cuisines_Cafe, Continental, Desserts",0.0
+"cat__Cuisines_Cafe, Continental, Chinese",0.0
+"cat__Cuisines_Cafe, Continental",0.0
+"cat__Cuisines_Cafe, Coffee and Tea, Sandwich",0.0
+"cat__Cuisines_Cafe, Coffee and Tea, Modern Australian",0.0
+"cat__Cuisines_Cafe, Chinese, Thai, North Indian, Continental",0.0
+"cat__Cuisines_Cafe, Chinese, North Indian",0.0
+"cat__Cuisines_Cafe, Chinese, Italian",0.0
+"cat__Cuisines_Cafe, Chinese, Fast Food, Seafood",0.0
+"cat__Cuisines_Cafe, Chinese, Fast Food, Italian",0.0
+"cat__Cuisines_Cafe, Fast Food, Continental",0.0
+"cat__Cuisines_Cafe, Fast Food, Chinese",0.0
+"cat__Cuisines_Cafe, Fast Food, Beverages",0.0
+"cat__Cuisines_Cafe, Fast Food, American",0.0
+"cat__Cuisines_Cafe, European, Mexican",0.0
+"cat__Cuisines_Cafe, European",0.0
+"cat__Cuisines_Cafe, Desserts, Bakery",0.0
+"cat__Cuisines_Cafe, Desserts",0.0
+"cat__Cuisines_Cafe, Continental, North Indian, Italian, Chinese, Bakery, Desserts, Finger Food",0.0
+"cat__Cuisines_Cafe, Continental, North Indian, Chinese, Mexican",0.0
+"cat__Cuisines_Cafe, Continental, North Indian, Chinese",0.0
+"cat__Cuisines_Cafe, Continental, Mexican, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Cafe, Continental, Italian, Street Food",0.0
+"cat__Cuisines_Cafe, Continental, Italian, Pizza",0.0
+"cat__Cuisines_Cafe, Continental, Italian, North Indian",0.0
+"cat__Cuisines_Cafe, Continental, Italian, Mexican",0.0
+"cat__Cuisines_American, Italian, Cafe",0.0
+"cat__Cuisines_American, Italian, Bakery, Deli, Burger, Sandwich, Pizza",0.0
+"cat__Cuisines_American, International, Sushi",0.0
+"cat__Cuisines_American, International, Southwestern",0.0
+"cat__Cuisines_American, Hawaiian",0.0
+"cat__Cuisines_American, Greek, Seafood",0.0
+"cat__Cuisines_American, Greek",0.0
+"cat__Cuisines_American, French",0.0
+"cat__Cuisines_American, Fast Food, Desserts, Steak",0.0
+"cat__Cuisines_Cafe, Grill",0.0
+"cat__Cuisines_Cafe, Fast Food, Street Food",0.0
+"cat__Cuisines_Cafe, Fast Food, Pizza",0.0
+"cat__Cuisines_Cafe, Fast Food, North Indian",0.0
+"cat__Cuisines_Cafe, Fast Food, Italian",0.0
+"cat__Cuisines_Cafe, Fast Food, Healthy Food",0.0
+"cat__Cuisines_Cafe, Fast Food, Desserts",0.0
+"cat__Cuisines_Cafe, Italian, Continental, Mexican, Mediterranean",0.0
+"cat__Cuisines_Cafe, Italian, Continental, Mexican",0.0
+"cat__Cuisines_Cafe, Italian, Continental, Fast Food",0.0
+"cat__Cuisines_Cafe, Italian, Continental, Desserts",0.0
+"cat__Cuisines_Cafe, Italian, Continental, Chinese",0.0
+"cat__Cuisines_Cafe, Italian, Continental",0.0
+"cat__Cuisines_Cafe, Italian, Coffee and Tea, Western, Indonesian",0.0
+"cat__Cuisines_Cafe, Italian, Chinese, North Indian",0.0
+"cat__Cuisines_Cafe, Italian, Chinese, Continental",0.0
+"cat__Cuisines_Cafe, Italian, Chinese",0.0
+"cat__Cuisines_Cafe, Italian, Bakery",0.0
+"cat__Cuisines_Cafe, Italian",0.0
+"cat__Cuisines_Cafe, Healthy Food, North Indian",0.0
+"cat__Cuisines_Cafe, Healthy Food, Continental, Italian, Asian",0.0
+"cat__Cuisines_Cafe, Healthy Food, Continental",0.0
+"cat__Cuisines_American, Italian, Chinese",0.0
+"cat__Cuisines_Cafe, Kiwi, Ice Cream, Desserts",0.0
+"cat__Cuisines_Cafe, Kiwi",0.0
+"cat__Cuisines_Cafe, Italian, Salad",0.0
+"cat__Cuisines_Cafe, Italian, Pizza, European, Bakery, Deli",0.0
+"cat__Cuisines_Cafe, Italian, North Indian",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, Salad, Desserts",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, North Indian, Continental",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, Continental",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, Chinese, North Indian",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, Chinese",0.0
+"cat__Cuisines_Cafe, Italian, Mexican, Bakery",0.0
+"cat__Cuisines_Cafe, Italian, Lebanese, Continental, Mediterranean",0.0
+"cat__Cuisines_Cafe, Italian, Lebanese",0.0
+"cat__Cuisines_Cafe, Italian, Japanese, Continental",0.0
+"cat__Cuisines_Cafe, Italian, Fast Food",0.0
+"cat__Cuisines_Cafe, Italian, European, Bakery",0.0
+"cat__Cuisines_Cafe, North Indian, Fast Food",0.0
+"cat__Cuisines_Cafe, North Indian, Continental, Italian",0.0
+"cat__Cuisines_Cafe, North Indian, Continental, Chinese",0.0
+"cat__Cuisines_Cafe, North Indian, Continental",0.0
+"cat__Cuisines_Cafe, North Indian, Chinese, South Indian",0.0
+"cat__Cuisines_Cafe, North Indian, Chinese, Continental",0.0
+"cat__Cuisines_Cafe, North Indian",0.0
+"cat__Cuisines_Cafe, Mughlai, North Indian",0.0
+"cat__Cuisines_Cafe, Mexican, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Cafe, Mexican, Italian, Fast Food",0.0
+"cat__Cuisines_Cafe, Mexican, Italian, Continental",0.0
+"cat__Cuisines_Cafe, Mexican, American, Italian, Lebanese, Continental",0.0
+"cat__Cuisines_Cafe, Mexican",0.0
+"cat__Cuisines_Cafe, Mediterranean",0.0
+"cat__Cuisines_Cafe, Lebanese, Italian",0.0
+"cat__Cuisines_Cafe, Korean",0.0
+"cat__Cuisines_Caribbean, Seafood",0.0
+"cat__Cuisines_Caribbean, Mexican, Cajun",0.0
+cat__Cuisines_Cajun,0.0
+"cat__Cuisines_Cafe, Tea, Desserts",0.0
+"cat__Cuisines_Cafe, Tea",0.0
+"cat__Cuisines_Cafe, Street Food",0.0
+"cat__Cuisines_Cafe, Sri Lankan, Continental, American",0.0
+"cat__Cuisines_Cafe, South Indian, North Indian, Bakery",0.0
+"cat__Cuisines_Cafe, Pizza, Burger",0.0
+"cat__Cuisines_Cafe, Pizza",0.0
+"cat__Cuisines_Cafe, Patisserie, Bakery, Desserts",0.0
+"cat__Cuisines_Cafe, Patisserie",0.0
+"cat__Cuisines_Cafe, North Indian, Lebanese, Continental",0.0
+"cat__Cuisines_Cafe, North Indian, Italian, Japanese, Fast Food",0.0
+"cat__Cuisines_Cafe, North Indian, Italian",0.0
+"cat__Cuisines_Chinese, Continental, Singaporean",0.0
+"cat__Cuisines_Chinese, Continental, North Indian, Mughlai",0.0
+"cat__Cuisines_Chinese, Continental, North Indian, Mexican",0.0
+"cat__Cuisines_Chinese, Continental, North Indian",0.0
+"cat__Cuisines_Chinese, Continental, Mexican",0.0
+"cat__Cuisines_Chinese, Continental",0.0
+"cat__Cuisines_Chinese, Canadian",0.0
+"cat__Cuisines_Chinese, Cafe, North Indian, Desserts",0.0
+"cat__Cuisines_Chinese, Cafe, Fast Food",0.0
+"cat__Cuisines_Chinese, Beverages",0.0
+"cat__Cuisines_Chinese, Bakery",0.0
+"cat__Cuisines_Chinese, Assamese",0.0
+"cat__Cuisines_Chinese, Asian, Thai",0.0
+"cat__Cuisines_Chinese, Asian",0.0
+"cat__Cuisines_Charcoal Grill, Italian, North Indian, European, Indonesian, Thai",0.0
+"cat__Cuisines_Caribbean, Seafood, Steak",0.0
+"cat__Cuisines_Chinese, Japanese, Sushi",0.0
+"cat__Cuisines_Chinese, Japanese, Italian, Seafood",0.0
+"cat__Cuisines_Chinese, Japanese",0.0
+"cat__Cuisines_Chinese, Italian, North Indian, Mexican, Mediterranean, Thai",0.0
+"cat__Cuisines_Chinese, Italian, North Indian",0.0
+"cat__Cuisines_Chinese, Italian, Fast Food",0.0
+"cat__Cuisines_Chinese, Italian, Continental, North Indian",0.0
+"cat__Cuisines_Chinese, Italian, Continental",0.0
+"cat__Cuisines_Chinese, Healthy Food",0.0
+"cat__Cuisines_Chinese, Fast Food, North Indian, South Indian, Street Food, Mithai",0.0
+"cat__Cuisines_Chinese, Fast Food, North Indian, South Indian",0.0
+"cat__Cuisines_Chinese, Fast Food, North Indian",0.0
+"cat__Cuisines_Chinese, Fast Food, Ice Cream",0.0
+"cat__Cuisines_Chinese, Fast Food, Bakery",0.0
+"cat__Cuisines_Chinese, Dim Sum",0.0
+"cat__Cuisines_Chinese, Continental, Thai",0.0
+"cat__Cuisines_Chinese, North Indian, Italian, Mughlai",0.0
+"cat__Cuisines_Chinese, North Indian, Italian, Mexican",0.0
+"cat__Cuisines_Chinese, North Indian, Italian",0.0
+"cat__Cuisines_Chinese, North Indian, Fast Food, Italian",0.0
+"cat__Cuisines_Chinese, North Indian, Continental, Mexican",0.0
+"cat__Cuisines_Chinese, North Indian, Continental, Italian",0.0
+"cat__Cuisines_Chinese, North Indian, Continental",0.0
+"cat__Cuisines_Chinese, North Indian, Cafe",0.0
+"cat__Cuisines_Chinese, Mughlai",0.0
+"cat__Cuisines_Chinese, Mexican, Italian",0.0
+"cat__Cuisines_Chinese, Mexican, Fast Food, Continental",0.0
+"cat__Cuisines_Chinese, Mangalorean",0.0
+"cat__Cuisines_Chinese, Japanese, Thai, Malaysian, Vietnamese, Asian",0.0
+"cat__Cuisines_Chinese, Japanese, Thai, Asian",0.0
+"cat__Cuisines_Chinese, South Indian, North Indian",0.0
+"cat__Cuisines_Chinese, South Indian, Fast Food",0.0
+"cat__Cuisines_Chinese, South Indian",0.0
+"cat__Cuisines_Chinese, Seafood, Thai",0.0
+"cat__Cuisines_Chinese, Seafood, North Indian, Biryani",0.0
+"cat__Cuisines_Chinese, Seafood, Asian",0.0
+"cat__Cuisines_Chinese, Seafood",0.0
+"cat__Cuisines_Chinese, Pizza",0.0
+"cat__Cuisines_Chinese, North Indian, Thai",0.0
+"cat__Cuisines_Chinese, North Indian, Street Food",0.0
+"cat__Cuisines_Chinese, North Indian, South Indian, Street Food",0.0
+"cat__Cuisines_Chinese, North Indian, South Indian, Healthy Food",0.0
+"cat__Cuisines_Chinese, North Indian, South Indian, Fast Food",0.0
+"cat__Cuisines_Chinese, North Indian, South Indian",0.0
+"cat__Cuisines_Chinese, North Indian, Mughlai, Continental",0.0
+"cat__Cuisines_Chinese, North Indian, Mithai, Street Food",0.0
+"cat__Cuisines_Chinese, Thai, Seafood",0.0
+"cat__Cuisines_Chinese, Thai, North Indian, South Indian",0.0
+"cat__Cuisines_Chinese, Thai, North Indian, Japanese",0.0
+"cat__Cuisines_Chinese, Thai, North Indian",0.0
+"cat__Cuisines_Chinese, Thai, Malaysian, Vietnamese, Korean, Indonesian, Asian",0.0
+"cat__Cuisines_Chinese, Thai, Malaysian, Indonesian",0.0
+"cat__Cuisines_Chinese, Thai, Japanese, Tibetan",0.0
+"cat__Cuisines_Chinese, Thai, Japanese",0.0
+"cat__Cuisines_Chinese, Thai, Fast Food",0.0
+"cat__Cuisines_Chinese, Thai, Continental, North Indian",0.0
+"cat__Cuisines_Chinese, Thai, Asian, Malaysian, Vietnamese, Japanese",0.0
+"cat__Cuisines_Chinese, Thai, Asian, Japanese, Korean, Seafood",0.0
+"cat__Cuisines_Chinese, Sushi, Thai",0.0
+"cat__Cuisines_Chinese, Street Food",0.0
+"cat__Cuisines_Chinese, Steak",0.0
+"cat__Cuisines_Continental, American, Fast Food",0.0
+"cat__Cuisines_Continental, American, Cafe",0.0
+"cat__Cuisines_Continental, American",0.0
+"cat__Cuisines_Contemporary, Italian",0.0
+"cat__Cuisines_Contemporary, Burger, European",0.0
+cat__Cuisines_Contemporary,0.0
+"cat__Cuisines_Coffee and Tea, Tea, Modern Australian",0.0
+"cat__Cuisines_Coffee and Tea, Tapas, Australian",0.0
+"cat__Cuisines_Coffee and Tea, Sandwich",0.0
+"cat__Cuisines_Coffee and Tea, Mediterranean",0.0
+"cat__Cuisines_Coffee and Tea, Cuban, Latin American",0.0
+"cat__Cuisines_Chinese, Tibetan, Japanese",0.0
+"cat__Cuisines_Chinese, Thai, Tibetan, Japanese",0.0
+"cat__Cuisines_Chinese, Thai, Tibetan",0.0
+"cat__Cuisines_Chinese, Thai, Sushi",0.0
+"cat__Cuisines_Continental, Burger, Pizza, North Indian, European, Finger Food",0.0
+"cat__Cuisines_Continental, Burger, American",0.0
+"cat__Cuisines_Continental, Asian, Sushi",0.0
+"cat__Cuisines_Continental, Asian, North Indian, Italian",0.0
+"cat__Cuisines_Continental, Asian, North Indian",0.0
+"cat__Cuisines_Continental, Asian, Italian, Mediterranean, Burger",0.0
+"cat__Cuisines_Continental, Asian",0.0
+"cat__Cuisines_Continental, American, Tex-Mex, North Indian",0.0
+"cat__Cuisines_Continental, American, Seafood",0.0
+"cat__Cuisines_Continental, American, North Indian, Chinese",0.0
+"cat__Cuisines_Continental, American, North Indian",0.0
+"cat__Cuisines_Continental, American, Italian, Seafood, North Indian, Cafe",0.0
+"cat__Cuisines_Continental, American, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Continental, American, Italian, Mediterranean",0.0
+"cat__Cuisines_Continental, American, Italian, Bakery",0.0
+"cat__Cuisines_Continental, American, Italian",0.0
+"cat__Cuisines_American, European, North Indian",0.0
+"cat__Cuisines_American, European",0.0
+"cat__Cuisines_American, Diner, Southern",0.0
+"cat__Cuisines_American, Desserts, Steak",0.0
+"cat__Cuisines_American, Desserts, Diner",0.0
+"cat__Cuisines_American, Desserts",0.0
+"cat__Cuisines_American, Continental, North Indian, Chinese",0.0
+"cat__Cuisines_American, Continental, Italian, North Indian, Asian",0.0
+"cat__Cuisines_American, Continental, Italian, Bakery",0.0
+"cat__Cuisines_American, Continental, Italian",0.0
+"cat__Cuisines_American, Continental, Burger",0.0
+"cat__Cuisines_American, Chinese, North Indian, Italian",0.0
+"cat__Cuisines_American, Cafe",0.0
+"cat__Cuisines_Continental, Cafe, Italian, Pizza, North Indian, Chinese, Bakery, Mughlai",0.0
+"cat__Cuisines_Continental, Cafe, Desserts, Bakery",0.0
+"cat__Cuisines_Continental, Cafe",0.0
+"cat__Cuisines_Continental, Fast Food, North Indian, Asian",0.0
+"cat__Cuisines_Continental, Fast Food, Desserts, Indian",0.0
+"cat__Cuisines_Continental, Fast Food, Chinese, Charcoal Grill, Mexican",0.0
+"cat__Cuisines_Continental, Fast Food",0.0
+"cat__Cuisines_Continental, European, Asian, North Indian, Chinese, Italian",0.0
+"cat__Cuisines_Continental, European",0.0
+"cat__Cuisines_Continental, Chinese, Thai, Mughlai, North Indian",0.0
+"cat__Cuisines_Continental, Chinese, Thai, Mediterranean",0.0
+"cat__Cuisines_Continental, Chinese, Thai, Malaysian, North Indian",0.0
+"cat__Cuisines_Continental, Chinese, North Indian, Mughlai",0.0
+"cat__Cuisines_Continental, Chinese, North Indian, Healthy Food",0.0
+"cat__Cuisines_Continental, Chinese, Japanese, North Indian, Thai",0.0
+"cat__Cuisines_Continental, Chinese, Italian, Cafe",0.0
+"cat__Cuisines_Continental, Cafe, Spanish, Italian, European, Greek, Mediterranean",0.0
+"cat__Cuisines_American, European, Sandwich",0.0
+"cat__Cuisines_Continental, Italian, North Indian, Mughlai",0.0
+"cat__Cuisines_Continental, Italian, North Indian, Lebanese, Thai",0.0
+"cat__Cuisines_Continental, Italian, North Indian, Lebanese",0.0
+"cat__Cuisines_Continental, Italian, North Indian, Chinese, Lebanese",0.0
+"cat__Cuisines_Continental, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Continental, Italian, Mexican",0.0
+"cat__Cuisines_Continental, Italian, Mediterranean, Asian",0.0
+"cat__Cuisines_Continental, Italian, Mediterranean",0.0
+"cat__Cuisines_Continental, Italian, Chinese",0.0
+"cat__Cuisines_Continental, Italian, Asian, Indian",0.0
+"cat__Cuisines_Continental, Italian, American, North Indian",0.0
+"cat__Cuisines_Continental, Italian, American",0.0
+"cat__Cuisines_Continental, Italian",0.0
+"cat__Cuisines_Continental, Goan, Seafood, North Indian",0.0
+"cat__Cuisines_Continental, Finger Food, Chinese, North Indian",0.0
+"cat__Cuisines_Continental, Finger Food",0.0
+"cat__Cuisines_Continental, North Indian, Chinese, Italian, Finger Food",0.0
+"cat__Cuisines_Continental, North Indian, Chinese, European, Asian",0.0
+"cat__Cuisines_Continental, North Indian, Chinese, Arabian, Thai",0.0
+"cat__Cuisines_Continental, North Indian, Asian",0.0
+"cat__Cuisines_Continental, Modern Indian, Asian",0.0
+"cat__Cuisines_Continental, Mexican, North Indian, Chinese",0.0
+"cat__Cuisines_Continental, Mexican, Italian",0.0
+"cat__Cuisines_Continental, Mexican, Fast Food, Chinese",0.0
+"cat__Cuisines_Continental, Mexican, Burger, American, Pizza, Tex-Mex",0.0
+"cat__Cuisines_Continental, Mexican, Beverages, Desserts, North Indian, Chinese, Rajasthani",0.0
+"cat__Cuisines_Continental, Mexican, American, Italian, North Indian",0.0
+"cat__Cuisines_Continental, Kerala",0.0
+"cat__Cuisines_Continental, Kashmiri, Italian, North Indian, Moroccan",0.0
+"cat__Cuisines_Continental, Italian, Thai, Finger Food",0.0
+"cat__Cuisines_Continental, Italian, Pizza, Asian",0.0
+"cat__Cuisines_American, Burger, Fast Food",0.0
+"cat__Cuisines_American, Burger, Cajun",0.0
+"cat__Cuisines_American, Burger, Cafe",0.0
+"cat__Cuisines_American, Burger",0.0
+"cat__Cuisines_American, Breakfast, Vegetarian",0.0
+"cat__Cuisines_American, Breakfast, Hawaiian",0.0
+"cat__Cuisines_American, Breakfast, Greek",0.0
+"cat__Cuisines_American, Breakfast, Diner",0.0
+"cat__Cuisines_Continental, North Indian, Italian",0.0
+"cat__Cuisines_Continental, North Indian, Finger Food",0.0
+"cat__Cuisines_Continental, North Indian, European, Asian",0.0
+"cat__Cuisines_Continental, North Indian, European",0.0
+"cat__Cuisines_Desserts, Bakery, Fast Food",0.0
+"cat__Cuisines_Desserts, Bakery",0.0
+"cat__Cuisines_Desserts, American",0.0
+"cat__Cuisines_Cuban, Spanish",0.0
+"cat__Cuisines_Continental, Tex-Mex",0.0
+"cat__Cuisines_Continental, South African, Beverages, Desserts, Seafood, Grill, Ice Cream, International",0.0
+"cat__Cuisines_Continental, Seafood, North Indian",0.0
+"cat__Cuisines_Continental, Seafood, Goan, Andhra, Kerala, Thai",0.0
+"cat__Cuisines_Continental, North Indian, Thai, Chinese",0.0
+"cat__Cuisines_Continental, North Indian, South Indian",0.0
+"cat__Cuisines_Continental, North Indian, Mughlai, Burmese",0.0
+"cat__Cuisines_Continental, North Indian, Mexican",0.0
+"cat__Cuisines_Continental, North Indian, Italian, Asian",0.0
+"cat__Cuisines_American, Burger, Sandwich",0.0
+"cat__Cuisines_American, Burger, Pizza, Cafe",0.0
+"cat__Cuisines_Desserts, North Indian, Chinese, South Indian, Fast Food, Street Food",0.0
+"cat__Cuisines_Desserts, Mithai",0.0
+"cat__Cuisines_Desserts, Middle Eastern, Turkish",0.0
+"cat__Cuisines_Desserts, Latin American, Argentine",0.0
+"cat__Cuisines_Desserts, Italian, Pizza",0.0
+"cat__Cuisines_Desserts, Ice Cream, North Indian",0.0
+"cat__Cuisines_Desserts, Ice Cream, Fast Food",0.0
+"cat__Cuisines_Desserts, Greek, Sandwich",0.0
+"cat__Cuisines_Desserts, Fast Food, Chinese",0.0
+"cat__Cuisines_Desserts, Fast Food",0.0
+"cat__Cuisines_Desserts, Beverages, Juices",0.0
+"cat__Cuisines_Desserts, Bar Food",0.0
+"cat__Cuisines_Desserts, Bakery, Western",0.0
+"cat__Cuisines_Desserts, Bakery, Pizza, Burger, Continental",0.0
+"cat__Cuisines_European, Continental, North Indian",0.0
+"cat__Cuisines_European, Continental",0.0
+"cat__Cuisines_European, Chinese, North Indian, Italian",0.0
+"cat__Cuisines_European, Chinese",0.0
+"cat__Cuisines_European, Cafe",0.0
+"cat__Cuisines_European, Asian, Mediterranean, Modern Indian, Desserts, Finger Food",0.0
+"cat__Cuisines_European, Asian",0.0
+"cat__Cuisines_European, Arabian, Japanese, Bakery, Desserts",0.0
+"cat__Cuisines_European, American, Street Food",0.0
+"cat__Cuisines_European, American",0.0
+cat__Cuisines_Drinks Only,0.0
+"cat__Cuisines_Desserts, Thai",0.0
+"cat__Cuisines_Desserts, Sandwich, Southern",0.0
+"cat__Cuisines_Desserts, Sandwich, Ice Cream",0.0
+"cat__Cuisines_Fast Food, American, Italian",0.0
+"cat__Cuisines_European, South African, Steak",0.0
+"cat__Cuisines_European, South African",0.0
+"cat__Cuisines_European, North Indian, Mediterranean, American",0.0
+"cat__Cuisines_European, North Indian, Continental, Italian",0.0
+"cat__Cuisines_European, North Indian",0.0
+"cat__Cuisines_European, Lebanese, Mediterranean",0.0
+"cat__Cuisines_European, Italian, Thai, Chinese, North Indian",0.0
+"cat__Cuisines_European, Italian, North Indian",0.0
+"cat__Cuisines_European, Italian, Mediterranean",0.0
+"cat__Cuisines_European, Italian, Desserts",0.0
+"cat__Cuisines_European, Italian, Cafe",0.0
+"cat__Cuisines_European, Italian",0.0
+"cat__Cuisines_European, German",0.0
+"cat__Cuisines_European, Desserts",0.0
+"cat__Cuisines_Fast Food, Italian",0.0
+"cat__Cuisines_Fast Food, Desserts, Ice Cream, Beverages",0.0
+"cat__Cuisines_Fast Food, Desserts",0.0
+"cat__Cuisines_Fast Food, Chinese, North Indian",0.0
+"cat__Cuisines_Fast Food, Chinese, Mithai, Street Food",0.0
+"cat__Cuisines_Fast Food, Chinese, Italian",0.0
+"cat__Cuisines_Fast Food, Chinese, Bengali",0.0
+"cat__Cuisines_Fast Food, Chinese, Bakery",0.0
+"cat__Cuisines_Fast Food, Chinese",0.0
+"cat__Cuisines_Fast Food, Cafe, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Fast Food, Cafe, Desserts, Bakery",0.0
+"cat__Cuisines_Fast Food, Cafe",0.0
+"cat__Cuisines_Fast Food, Biryani",0.0
+"cat__Cuisines_Fast Food, Beverages, Desserts",0.0
+"cat__Cuisines_Fast Food, Bakery",0.0
+"cat__Cuisines_Fast Food, American, Salad, Healthy Food",0.0
+"cat__Cuisines_American, BBQ, Sandwich",0.0
+"cat__Cuisines_American, BBQ, Burger",0.0
+"cat__Cuisines_American, BBQ",0.0
+"cat__Cuisines_American, Asian, Burger",0.0
+"cat__Cuisines_African, Portuguese",0.0
+cat__Cuisines_African,0.0
+cat__Cuisines_Afghani,0.0
+cat__City_��stanbul,0.0
+cat__City_Yorkton,0.0
+cat__City_Winchester Bay,0.0
+"cat__Cuisines_Fast Food, Mexican, Tex-Mex",0.0
+"cat__Cuisines_Fast Food, Maharashtrian, North Indian",0.0
+"cat__Cuisines_Fast Food, Italian, Pizza",0.0
+"cat__Cuisines_Fast Food, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Fast Food, Italian, Chinese",0.0
+"cat__Cuisines_Fast Food, Italian, Beverages",0.0
+"cat__Cuisines_Fast Food, South Indian, Chinese, Mithai",0.0
+"cat__Cuisines_Fast Food, South Indian, Chinese",0.0
+"cat__Cuisines_Fast Food, South Indian",0.0
+"cat__Cuisines_Fast Food, North Indian, South Indian, Chinese, Street Food, Mithai",0.0
+"cat__Cuisines_Fast Food, North Indian, South Indian, Chinese, Bakery",0.0
+"cat__Cuisines_Fast Food, North Indian, Mughlai",0.0
+"cat__Cuisines_Fast Food, North Indian, Chinese, South Indian, Ice Cream",0.0
+"cat__Cuisines_Fast Food, North Indian, Chinese, Desserts",0.0
+"cat__Cuisines_Fast Food, North Indian, Beverages",0.0
+"cat__Cuisines_Fast Food, North Indian, Bakery",0.0
+"cat__Cuisines_Fast Food, North Indian",0.0
+"cat__Cuisines_American, BBQ, Steak",0.0
+"cat__Cuisines_American, BBQ, Southern",0.0
+"cat__Cuisines_Finger Food, Italian, North Indian",0.0
+"cat__Cuisines_Finger Food, Italian",0.0
+"cat__Cuisines_Finger Food, European, North Indian",0.0
+"cat__Cuisines_Finger Food, European",0.0
+"cat__Cuisines_Finger Food, Continental, North Indian",0.0
+"cat__Cuisines_Finger Food, Continental, Italian, Chinese",0.0
+"cat__Cuisines_Finger Food, Continental, Italian",0.0
+"cat__Cuisines_Filipino, Mexican",0.0
+"cat__Cuisines_Filipino, Japanese, Asian",0.0
+cat__Cuisines_Filipino,0.0
+"cat__Cuisines_Fast Food, Turkish",0.0
+"cat__Cuisines_Fast Food, Tea",0.0
+"cat__Cuisines_Fast Food, Street Food, South Indian",0.0
+"cat__Cuisines_Fast Food, Street Food, Chinese",0.0
+"cat__Cuisines_Fast Food, Street Food, Beverages",0.0
+"cat__Cuisines_German, Ice Cream",0.0
+cat__Cuisines_German,0.0
+"cat__Cuisines_French, Western",0.0
+"cat__Cuisines_French, Kiwi",0.0
+"cat__Cuisines_French, Italian",0.0
+"cat__Cuisines_Finger Food, North Indian, Italian, European, Continental",0.0
+"cat__Cuisines_Finger Food, North Indian, Italian, Continental, Thai, South Indian",0.0
+"cat__Cuisines_Finger Food, North Indian, Italian",0.0
+"cat__Cuisines_Finger Food, North Indian, Continental, Italian",0.0
+"cat__Cuisines_Finger Food, North Indian, Chinese",0.0
+"cat__Cuisines_Finger Food, North Indian",0.0
+"cat__Cuisines_Finger Food, Italian, Spanish, Greek",0.0
+cat__Cuisines_Gujarati,0.0
+"cat__Cuisines_Grill, Steak, Burger, Sushi, Tapas",0.0
+"cat__Cuisines_Greek, Mediterranean, Vegetarian",0.0
+"cat__Cuisines_Greek, Mediterranean",0.0
+"cat__Cuisines_Greek, Lebanese",0.0
+"cat__Cuisines_Greek, Italian",0.0
+"cat__Cuisines_Goan, Seafood, North Indian",0.0
+"cat__Cuisines_Goan, Seafood, Chinese, North Indian",0.0
+"cat__Cuisines_Goan, Seafood, Chinese",0.0
+"cat__Cuisines_Goan, Seafood",0.0
+"cat__Cuisines_Goan, North Indian, Chinese",0.0
+"cat__Cuisines_Goan, Mangalorean, Continental, French",0.0
+"cat__Cuisines_Goan, Chinese, Indian, North Indian",0.0
+"cat__Cuisines_Goan, American, Portuguese",0.0
+cat__Cuisines_Goan,0.0
+"cat__Cuisines_Healthy Food, Juices, Salad",0.0
+"cat__Cuisines_Healthy Food, Italian, Juices, Beverages",0.0
+"cat__Cuisines_Healthy Food, Fast Food, Salad",0.0
+"cat__Cuisines_Healthy Food, Fast Food",0.0
+"cat__Cuisines_Healthy Food, European, Continental, Salad",0.0
+"cat__Cuisines_Healthy Food, Continental, North Indian, Salad",0.0
+"cat__Cuisines_Healthy Food, Continental, Juices, Salad",0.0
+"cat__Cuisines_Healthy Food, Continental, Juices, Beverages, Italian, Salad, Lebanese",0.0
+"cat__Cuisines_Healthy Food, Continental, Italian",0.0
+"cat__Cuisines_Healthy Food, Continental",0.0
+"cat__Cuisines_Healthy Food, Cafe, Desserts, Italian, Bakery",0.0
+"cat__Cuisines_Healthy Food, Beverages",0.0
+"cat__Cuisines_Hawaiian, Seafood, Steak",0.0
+"cat__Cuisines_Hawaiian, Seafood",0.0
+cat__Cuisines_Hawaiian,0.0
+"cat__Cuisines_Gujarati, South Indian, North Indian",0.0
+"cat__Cuisines_Ice Cream, Desserts, Beverages",0.0
+"cat__Cuisines_Ice Cream, Beverages, Fast Food",0.0
+"cat__Cuisines_Ice Cream, Beverages",0.0
+"cat__Cuisines_Hyderabadi, North Indian, Biryani",0.0
+"cat__Cuisines_Hyderabadi, North Indian",0.0
+"cat__Cuisines_Hyderabadi, Fast Food",0.0
+"cat__Cuisines_Hyderabadi, Biryani, North Indian",0.0
+"cat__Cuisines_Hyderabadi, Awadhi",0.0
+cat__Cuisines_Hyderabadi,0.0
+"cat__Cuisines_Healthy Food, Seafood, Beverages, Belgian, Contemporary, Desserts, Finger Food, International",0.0
+"cat__Cuisines_Healthy Food, Salad, Italian, Continental",0.0
+cat__City_Birmingham,0.0
+"cat__Cuisines_Healthy Food, North Indian, Chinese, Continental",0.0
+"cat__Cuisines_Healthy Food, North Indian, Beverages",0.0
+"cat__Cuisines_Healthy Food, North Indian",0.0
+"cat__Cuisines_Healthy Food, Juices, Salad, Italian, Continental",0.0
+cat__City_Weirton,0.0
+cat__City_Waterloo,0.0
+cat__City_Vizag,0.0
+cat__City_Victor Harbor,0.0
+cat__City_Trentham East,0.0
+cat__City_Tanunda,0.0
+cat__City_Tangerang,0.0
+cat__City_Taguig City,0.0
+cat__City_Tagaytay City,0.0
+"cat__Cuisines_Ice Cream, Street Food",0.0
+"cat__Cuisines_Ice Cream, Mithai, North Indian, Street Food",0.0
+"cat__Cuisines_Ice Cream, Fast Food, Beverages",0.0
+"cat__Cuisines_Ice Cream, Desserts, North Indian, Street Food",0.0
+"cat__Cuisines_Ice Cream, Desserts, Fast Food",0.0
+"cat__Cuisines_Ice Cream, Desserts, Continental",0.0
+"cat__Cuisines_Ice Cream, Desserts, Cafe",0.0
+"cat__Cuisines_Indian, North Indian, Street Food",0.0
+"cat__Cuisines_Indian, North Indian, South Indian, Chinese",0.0
+"cat__Cuisines_Indian, North Indian, Curry, Cafe",0.0
+"cat__Cuisines_Indian, North Indian, Chinese",0.0
+"cat__Cuisines_Indian, North Indian",0.0
+"cat__Cuisines_Indian, Middle Eastern",0.0
+"cat__Cuisines_Indian, International, Vegetarian",0.0
+"cat__Cuisines_Indian, Grill",0.0
+"cat__Cuisines_Indian, Curry",0.0
+"cat__Cuisines_Indian, Continental",0.0
+"cat__Cuisines_Indian, Chinese, Continental",0.0
+"cat__Cuisines_Indian, Cafe, Curry",0.0
+"cat__Cuisines_Indian, Cafe",0.0
+"cat__Cuisines_Indian, Asian, Durban, International, Desserts",0.0
+"cat__Cuisines_Indian, Asian",0.0
+cat__City_Bhubaneshwar,0.0
+"cat__Cuisines_Italian, Cafe",0.0
+"cat__Cuisines_Italian, Burger, Charcoal Grill",0.0
+"cat__Cuisines_Italian, American, Lebanese",0.0
+cat__Cuisines_Irish,0.0
+"cat__Cuisines_International, Tapas, Vegetarian",0.0
+"cat__Cuisines_International, Southern, Vegetarian",0.0
+"cat__Cuisines_International, Southern",0.0
+cat__City_Ahmedabad,0.0
+"cat__Cuisines_Thai, Japanese, Chinese, Indonesian, Vietnamese",0.0
+cat__Country Code_37,0.0
+cat__Cuisines_International,0.0
+"cat__Cuisines_Indian, Street Food",0.0
+"cat__Cuisines_Indian, Seafood",0.0
+"cat__Cuisines_Indian, Rajasthani",0.0
+"cat__Cuisines_Indian, Pakistani, Curry",0.0
+"cat__Cuisines_Indian, Pakistani",0.0
+"cat__Cuisines_Italian, Continental, North Indian",0.0
+"cat__Cuisines_Italian, Continental, Mexican, North Indian",0.0
+"cat__Cuisines_Italian, Continental, Mexican, Lebanese",0.0
+"cat__Cuisines_Italian, Continental, Mexican, Japanese, American, British",0.0
+"cat__Cuisines_Italian, Continental, Mexican, Cafe, Bakery",0.0
+"cat__Cuisines_Italian, Continental, Finger Food",0.0
+"cat__Cuisines_Italian, Continental, Chinese, North Indian",0.0
+"cat__Cuisines_Italian, Continental, Chinese, Mexican",0.0
+"cat__Cuisines_Italian, Continental, Cafe",0.0
+"cat__Cuisines_Italian, Continental",0.0
+"cat__Cuisines_Italian, Chinese, North Indian",0.0
+"cat__Cuisines_Italian, Chinese, Mexican, Thai, North Indian",0.0
+"cat__Cuisines_Italian, Chinese, Fast Food, North Indian",0.0
+"cat__Cuisines_Italian, Chinese, Continental, Thai, Mediterranean, Lebanese",0.0
+"cat__Cuisines_Italian, Cafe, Desserts",0.0
+"cat__Cuisines_Italian, Cafe, Chinese, Continental",0.0
+"cat__Cuisines_Italian, Mediterranean, Sushi, Desserts",0.0
+cat__Country Code_94,0.0
+"cat__Cuisines_Italian, Mediterranean, Continental, North Indian",0.0
+"cat__Cuisines_Italian, Mediterranean",0.0
+"cat__Cuisines_Italian, Lebanese, Mexican",0.0
+"cat__Cuisines_Italian, Lebanese, Fast Food, Bakery",0.0
+"cat__Cuisines_Italian, German, Continental",0.0
+"cat__Cuisines_Italian, Fusion, Cafe",0.0
+"cat__Cuisines_Italian, French, European, Cafe",0.0
+"cat__Cuisines_Italian, French, Cafe",0.0
+cat__Country Code_166,0.0
+"cat__Cuisines_Italian, French",0.0
+"cat__Cuisines_Italian, Fast Food, North Indian, Chinese",0.0
+"cat__Cuisines_Italian, Fast Food",0.0
+"cat__Cuisines_Italian, European, Cafe",0.0
+"cat__Cuisines_Italian, Deli",0.0
+cat__City_Santa Rosa,0.0
+cat__City_San Juan City,0.0
+cat__Country Code_184,0.0
+cat__Country Code_189,0.0
+cat__City_Quezon City,0.0
+cat__City_Pune,0.0
+cat__City_Princeton,0.0
+"cat__Cuisines_Italian, North Indian",0.0
+"cat__Cuisines_Italian, Mexican, Spanish, Thai, Vietnamese, Indonesian, American",0.0
+"cat__Cuisines_Italian, Mexican, Mediterranean",0.0
+"cat__Cuisines_Italian, Mexican, Continental, North Indian, Finger Food",0.0
+"cat__Cuisines_Italian, Mexican, Chinese, Thai, North Indian",0.0
+"cat__Cuisines_Italian, Mexican, Chinese",0.0
+"cat__Cuisines_Italian, Mexican, Cafe",0.0
+"cat__Cuisines_Italian, Mexican, American, Mediterranean",0.0
+"cat__Cuisines_Italian, Mexican",0.0
+cat__City_Balingup,0.0
+"cat__Cuisines_Italian, World Cuisine",0.0
+"cat__Cuisines_Italian, Tex-Mex, Continental, North Indian",0.0
+"cat__Cuisines_Italian, Seafood, Vegetarian",0.0
+"cat__Cuisines_Italian, Pizza, Lebanese",0.0
+"cat__Cuisines_Italian, Pizza, Cafe",0.0
+"cat__Cuisines_Italian, Pizza, Beverages, Desserts, Grill, Seafood",0.0
+"cat__Cuisines_Italian, North Indian, Desserts, Continental",0.0
+"cat__Cuisines_Italian, North Indian, Desserts",0.0
+"cat__Cuisines_Italian, North Indian, Continental",0.0
+"cat__Cuisines_Italian, North Indian, Chinese, Mughlai",0.0
+"cat__Cuisines_Italian, North Indian, Chinese",0.0
+cat__City_Surat,0.0
+cat__City_Sioux City,0.0
+cat__City_Singapore,0.0
+cat__City_Secunderabad,0.0
+"cat__Cuisines_Japanese, Sushi, Asian",0.0
+cat__City_Aurangabad,0.0
+"cat__Cuisines_Japanese, Steak, Sushi",0.0
+"cat__Cuisines_Japanese, Steak",0.0
+"cat__Cuisines_Japanese, Seafood, Sushi",0.0
+"cat__Cuisines_Japanese, Korean",0.0
+cat__City_Augusta,0.0
+"cat__Cuisines_Japanese, Chinese, Thai, Malaysian, Burmese, Asian",0.0
+"cat__Cuisines_Japanese, Chinese, Thai",0.0
+"cat__Cuisines_Japanese, Chinese, Malaysian, Thai, Vietnamese",0.0
+"cat__Cuisines_Japanese, Chinese, Asian, Thai",0.0
+"cat__Cuisines_Japanese, Chinese, Asian, Malaysian, Thai, Vietnamese",0.0
+"cat__Cuisines_Japanese, Chinese",0.0
+"cat__Cuisines_Japanese, Asian, Seafood, Sushi",0.0
+"cat__Cuisines_Japanese, Asian",0.0
+"cat__Cuisines_Japanese, American, North Indian, Fast Food",0.0
+"cat__Cuisines_Kashmiri, North Indian, Mughlai, South Indian, Maharashtrian, Gujarati",0.0
+"cat__Cuisines_Kashmiri, North Indian",0.0
+"cat__Cuisines_Kashmiri, Mughlai",0.0
+"cat__Cuisines_Kashmiri, Chinese, Mughlai",0.0
+cat__Cuisines_Kashmiri,0.0
+"cat__Cuisines_Juices, Healthy Food",0.0
+"cat__Cuisines_Juices, Desserts",0.0
+"cat__Cuisines_Juices, Beverages, Healthy Food",0.0
+"cat__Cuisines_Juices, Beverages, Fast Food",0.0
+"cat__Cuisines_Juices, Beverages",0.0
+cat__Cuisines_Juices,0.0
+"cat__Cuisines_Japanese, Thai, Sushi",0.0
+"cat__Cuisines_Japanese, Thai, Italian, Asian",0.0
+"cat__Cuisines_Japanese, Thai, Chinese",0.0
+cat__City_Athens,0.0
+"cat__Cuisines_Japanese, Sushi, Teriyaki",0.0
+"cat__Cuisines_Latin American, Steak",0.0
+"cat__Cuisines_Latin American, Mexican, Southwestern",0.0
+"cat__Cuisines_Latin American, Italian",0.0
+"cat__Cuisines_Korean, Chinese",0.0
+cat__Cuisines_Korean,0.0
+"cat__Cuisines_Kiwi, European",0.0
+"cat__Cuisines_Kerala, South Indian, Continental, North Indian, Seafood, Chinese",0.0
+"cat__Cuisines_Kerala, South Indian, Chinese, Biryani",0.0
+"cat__Cuisines_Kerala, South Indian",0.0
+"cat__Cuisines_Kerala, Indian, Chinese, Bakery",0.0
+"cat__Cuisines_Kerala, Fast Food",0.0
+"cat__Cuisines_Kerala, Biryani",0.0
+cat__Cuisines_Kerala,0.0
+"cat__Cuisines_Kebab, Turkish Pizza",0.0
+"cat__Cuisines_Kebab, Desserts, Turkish Pizza",0.0
+cat__City_Armidale,0.0
+"cat__Cuisines_Mediterranean, American, Asian",0.0
+cat__City_Ankara,0.0
+"cat__Cuisines_Malwani, North Indian, Chinese, Seafood",0.0
+"cat__Cuisines_Malaysian, Thai, Kerala, Vietnamese, Sri Lankan",0.0
+"cat__Cuisines_Malaysian, Thai",0.0
+"cat__Cuisines_Malaysian, Indonesian",0.0
+cat__Cuisines_Malaysian,0.0
+cat__Cuisines_Lucknowi,0.0
+"cat__Cuisines_Lebanese, North Indian",0.0
+"cat__Cuisines_Lebanese, Mediterranean, Middle Eastern, Arabian",0.0
+"cat__Cuisines_Lebanese, Mediterranean, Arabian",0.0
+"cat__Cuisines_Lebanese, Italian",0.0
+"cat__Cuisines_Lebanese, Chinese",0.0
+"cat__Cuisines_Lebanese, Arabian, Moroccan",0.0
+"cat__Cuisines_Lebanese, Arabian, Middle Eastern",0.0
+cat__Cuisines_Lebanese,0.0
+"cat__Cuisines_Mediterranean, Turkish",0.0
+"cat__Cuisines_Mediterranean, Tapas, Vegetarian",0.0
+"cat__Cuisines_Mediterranean, Seafood",0.0
+"cat__Cuisines_Mediterranean, Mexican, North Indian, American",0.0
+"cat__Cuisines_Mediterranean, Italian, European",0.0
+"cat__Cuisines_Mediterranean, Italian, Continental, Spanish, North Indian",0.0
+"cat__Cuisines_Mediterranean, Italian, American",0.0
+"cat__Cuisines_Mediterranean, Italian",0.0
+"cat__Cuisines_Mediterranean, European, American, North Indian",0.0
+"cat__Cuisines_Mediterranean, European",0.0
+"cat__Cuisines_Mediterranean, Continental, North Indian, Italian",0.0
+"cat__Cuisines_Mediterranean, Continental, Italian",0.0
+"cat__Cuisines_Mediterranean, Continental",0.0
+"cat__Cuisines_Mediterranean, Chinese, Continental",0.0
+"cat__Cuisines_Mediterranean, Cafe, European",0.0
+"cat__Cuisines_Mediterranean, Asian, Continental, North Indian, Arabian",0.0
+cat__City_Pocatello,0.0
+cat__City_Penola,0.0
+cat__City_Paynesville,0.0
+cat__City_Pasig City,0.0
+cat__City_Pasay City,0.0
+cat__City_Panchkula,0.0
+cat__City_Palm Cove,0.0
+cat__City_Albany,0.0
+cat__City_Ojo Caliente,0.0
+"cat__Cuisines_Mexican, Italian, North Indian, Continental, Asian",0.0
+"cat__Cuisines_Mexican, Italian, North Indian, Chinese",0.0
+"cat__Cuisines_Mexican, Italian, American",0.0
+"cat__Cuisines_Mexican, Italian",0.0
+"cat__Cuisines_Mexican, Grill",0.0
+"cat__Cuisines_Mexican, Fast Food",0.0
+"cat__Cuisines_Sushi, Thai",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian",0.0
+"cat__Cuisines_Mithai, North Indian, Chinese, Street Food",0.0
+"cat__Cuisines_Mithai, North Indian, Chinese",0.0
+"cat__Cuisines_Mithai, Fast Food",0.0
+"cat__Cuisines_Mithai, Chinese, Street Food",0.0
+"cat__Cuisines_Mithai, Bakery, Street Food, Chinese, South Indian",0.0
+"cat__Cuisines_Mithai, Bakery, Street Food",0.0
+"cat__Cuisines_Mithai, Bakery",0.0
+"cat__Cuisines_Middle Eastern, Mediterranean, North Indian",0.0
+"cat__Cuisines_Middle Eastern, Arabian",0.0
+"cat__Cuisines_Sushi, Japanese, Healthy Food",0.0
+"cat__Cuisines_Mexican, Spanish",0.0
+"cat__Cuisines_Mexican, Southwestern, Tex-Mex",0.0
+"cat__Cuisines_Mexican, Southwestern, Sushi",0.0
+"cat__Cuisines_Mexican, North Indian, European, Chinese, Italian",0.0
+cat__City_Potrero,0.0
+cat__Cuisines_Modern Australian,0.0
+"cat__Cuisines_Mithai, Street Food, North Indian, South Indian, Chinese, Fast Food, Beverages",0.0
+"cat__Cuisines_Mithai, Street Food, North Indian, South Indian, Chinese",0.0
+"cat__Cuisines_Mithai, Street Food, Fast Food",0.0
+"cat__Cuisines_Mithai, Street Food, Chinese",0.0
+"cat__Cuisines_Mithai, South Indian, Street Food",0.0
+"cat__Cuisines_Mithai, South Indian, Chinese, Street Food, North Indian",0.0
+"cat__Cuisines_Mithai, South Indian",0.0
+"cat__Cuisines_Mithai, North Indian, Street Food, Chinese, South Indian, Indian",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Street Food, Chinese",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Street Food",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Fast Food, Street Food, Chinese",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Chinese, Street Food",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Chinese, Fast Food",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Chinese, Bakery",0.0
+"cat__Cuisines_Mithai, North Indian, South Indian, Chinese",0.0
+"cat__Cuisines_Sushi, Japanese, Cantonese",0.0
+"cat__Cuisines_Mughlai, North Indian, Bengali, Continental",0.0
+"cat__Cuisines_Mughlai, Lucknowi, Awadhi",0.0
+"cat__Cuisines_Mughlai, Lucknowi",0.0
+"cat__Cuisines_Mughlai, Italian, Finger Food, Middle Eastern",0.0
+"cat__Cuisines_Mughlai, Hyderabadi",0.0
+"cat__Cuisines_Mughlai, Fast Food, North Indian",0.0
+"cat__Cuisines_Mughlai, Fast Food",0.0
+"cat__Cuisines_Mughlai, Continental, Chinese",0.0
+"cat__Cuisines_Mughlai, Chinese, North Indian",0.0
+"cat__Cuisines_Mughlai, Chinese",0.0
+"cat__Cuisines_Sushi, Asian",0.0
+"cat__Cuisines_Mughlai, Afghani",0.0
+cat__Country Code_214,0.0
+"cat__Cuisines_Modern Indian, Asian",0.0
+"cat__Cuisines_Modern Australian, Australian",0.0
+"cat__Cuisines_North Indian, Asian, European",0.0
+"cat__Cuisines_North Indian, Asian, Continental",0.0
+"cat__Cuisines_North Indian, Asian",0.0
+"cat__Cuisines_North Indian, Andhra, Mughlai",0.0
+"cat__Cuisines_North Indian, American, Italian",0.0
+"cat__Cuisines_North Indian, American, Chinese",0.0
+"cat__Cuisines_North Indian, American, Asian, Biryani",0.0
+"cat__Cuisines_North Indian, Afghani, Mughlai",0.0
+"cat__Cuisines_North Eastern, North Indian",0.0
+"cat__Cuisines_North Eastern, Continental, South Indian, Fast Food",0.0
+cat__Cuisines_Nepalese,0.0
+"cat__Cuisines_Naga, Chinese",0.0
+cat__Cuisines_Naga,0.0
+"cat__Cuisines_Mughlai, Street Food",0.0
+"cat__Cuisines_Mughlai, Pakistani, North Indian",0.0
+"cat__Cuisines_Mughlai, North Indian, South Indian",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Italian, Burger",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Italian",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Fast Food",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Desserts, Fast Food, Sandwich",0.0
+"cat__Cuisines_North Indian, Chinese, Cafe",0.0
+"cat__Cuisines_North Indian, Chinese, Biryani",0.0
+"cat__Cuisines_North Indian, Chinese, Arabian",0.0
+"cat__Cuisines_North Indian, Cafe, Italian, Mexican, Continental",0.0
+"cat__Cuisines_North Indian, Cafe",0.0
+"cat__Cuisines_North Indian, Biryani, Mughlai",0.0
+"cat__Cuisines_North Indian, Biryani, Chinese, Fast Food",0.0
+"cat__Cuisines_North Indian, Biryani, Chinese",0.0
+"cat__Cuisines_North Indian, Biryani",0.0
+"cat__Cuisines_North Indian, Beverages",0.0
+"cat__Cuisines_North Indian, Bengali",0.0
+"cat__Cuisines_North Indian, Asian, Italian",0.0
+cat__City_Miller,0.0
+cat__City_Middleton Beach,0.0
+cat__City_Mc Millan,0.0
+cat__City_Mayfield,0.0
+cat__City_Mangalore,0.0
+cat__City_Mandaluyong City,0.0
+cat__City_Manchester,0.0
+cat__City_Makati City,0.0
+"cat__Cuisines_Asian, Breakfast, Hawaiian",0.0
+cat__City_Macedon,0.0
+"cat__Cuisines_Asian, Bakery",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Rajasthani",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Mughlai",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Mediterranean, Asian",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Italian, Mexican, Lebanese",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Italian, Mexican",0.0
+"cat__Cuisines_North Indian, Chinese, Italian, Street Food, Desserts",0.0
+"cat__Cuisines_North Indian, Chinese, Italian, Mediterranean",0.0
+"cat__Cuisines_North Indian, Chinese, Italian, Lebanese, Mexican",0.0
+"cat__Cuisines_North Indian, Chinese, Italian, Fast Food",0.0
+"cat__Cuisines_North Indian, Chinese, Italian, American, Middle Eastern",0.0
+"cat__Cuisines_North Indian, Chinese, Italian",0.0
+"cat__Cuisines_North Indian, Chinese, Finger Food",0.0
+"cat__Cuisines_North Indian, Chinese, Fast Food, Street Food",0.0
+"cat__Cuisines_North Indian, Chinese, Fast Food, South Indian",0.0
+"cat__Cuisines_North Indian, Chinese, Fast Food, Mithai",0.0
+"cat__Cuisines_North Indian, Chinese, Fast Food, Cafe",0.0
+"cat__Cuisines_Arabian, North Indian",0.0
+"cat__Cuisines_North Indian, Chinese, Continental, Seafood",0.0
+cat__City_Nagpur,0.0
+cat__City_Monroe,0.0
+cat__City_Mohali,0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Seafood, Chettinad",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Mithai",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Italian",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Fast Food",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Chinese",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Bakery",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian",0.0
+"cat__Cuisines_North Indian, Chinese, Seafood, Chettinad",0.0
+"cat__Cuisines_North Indian, Chinese, Seafood",0.0
+"cat__Cuisines_North Indian, Chinese, Raw Meats",0.0
+"cat__Cuisines_North Indian, Chinese, Mughlai, South Indian",0.0
+"cat__Cuisines_North Indian, Chinese, Mughlai, Italian",0.0
+"cat__Cuisines_North Indian, Chinese, Mughlai, Continental",0.0
+"cat__Cuisines_North Indian, Chinese, Mexican, Italian, Thai, Lebanese",0.0
+"cat__Cuisines_North Indian, Chinese, Mexican, Beverages",0.0
+"cat__Cuisines_North Indian, Chinese, Mediterranean, Asian, Continental",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Italian, Thai, Mughlai",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Italian, Mexican",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Italian, Lebanese",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Italian",0.0
+"cat__Cuisines_North Indian, Continental, Beverages, Italian, Burger, Healthy Food, Mediterranean",0.0
+"cat__Cuisines_North Indian, Continental, Asian, Chinese, Thai",0.0
+"cat__Cuisines_North Indian, Continental, Asian",0.0
+"cat__Cuisines_North Indian, Continental",0.0
+"cat__Cuisines_North Indian, Chinese, Turkish",0.0
+"cat__Cuisines_North Indian, Chinese, Tibetan, Italian, Fast Food",0.0
+"cat__Cuisines_North Indian, Chinese, Thai, Mexican, Italian",0.0
+"cat__Cuisines_North Indian, Chinese, Thai, Italian, Middle Eastern",0.0
+"cat__Cuisines_North Indian, Chinese, Thai, Continental",0.0
+"cat__Cuisines_North Indian, Chinese, Street Food, Mithai",0.0
+"cat__Cuisines_Arabian, Middle Eastern",0.0
+"cat__Cuisines_North Indian, Chinese, South Indian, Street Food, Fast Food, Mithai",0.0
+"cat__Cuisines_North Indian, Continental, Salad",0.0
+"cat__Cuisines_North Indian, Continental, Mughlai, Asian",0.0
+"cat__Cuisines_North Indian, Continental, Mexican, Italian",0.0
+"cat__Cuisines_Arabian, Mexican",0.0
+"cat__Cuisines_North Indian, Continental, Italian, Thai, Chinese",0.0
+"cat__Cuisines_North Indian, Continental, Italian, Finger Food",0.0
+"cat__Cuisines_North Indian, Continental, Italian, Chinese",0.0
+"cat__Cuisines_North Indian, Continental, Italian, Asian",0.0
+"cat__Cuisines_North Indian, Continental, Italian",0.0
+"cat__Cuisines_North Indian, Continental, Goan",0.0
+"cat__Cuisines_North Indian, Continental, Finger Food",0.0
+"cat__Cuisines_North Indian, Continental, Fast Food",0.0
+"cat__Cuisines_North Indian, Continental, European, Chinese, Thai",0.0
+"cat__Cuisines_North Indian, Continental, European",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Seafood",0.0
+"cat__Cuisines_North Indian, Continental, Chinese, Japanese, Italian, Thai",0.0
+"cat__Cuisines_North Indian, Fast Food, Continental",0.0
+"cat__Cuisines_North Indian, Fast Food, Chinese, Mithai",0.0
+"cat__Cuisines_Arabian, Lebanese",0.0
+"cat__Cuisines_North Indian, Fast Food, Chinese, Continental",0.0
+"cat__Cuisines_North Indian, Fast Food, Chinese, Biryani, Mughlai",0.0
+"cat__Cuisines_North Indian, Fast Food, Biryani",0.0
+"cat__Cuisines_North Indian, Fast Food, Afghani",0.0
+"cat__Cuisines_North Indian, Fast Food",0.0
+cat__Cuisines_Arabian,0.0
+"cat__Cuisines_North Indian, European, Mediterranean",0.0
+"cat__Cuisines_North Indian, European, Continental, Finger Food",0.0
+"cat__Cuisines_North Indian, European, Continental",0.0
+"cat__Cuisines_North Indian, European, Asian, Mediterranean",0.0
+"cat__Cuisines_North Indian, European, Asian",0.0
+"cat__Cuisines_North Indian, European",0.0
+"cat__Cuisines_North Indian, Continental, Thai, Chinese",0.0
+cat__City_Lincoln,0.0
+cat__City_Lakeview,0.0
+cat__City_Lakes Entrance,0.0
+cat__City_Kolkata,0.0
+cat__City_Kochi,0.0
+"cat__Cuisines_Andhra, North Indian, Chinese",0.0
+cat__City_Johannesburg,0.0
+cat__City_Jakarta,0.0
+cat__City_Jaipur,0.0
+cat__City_Inverloch,0.0
+cat__City_Indore,0.0
+cat__City_Hyderabad,0.0
+"cat__Cuisines_North Indian, Finger Food",0.0
+cat__Cuisines_Andhra,0.0
+"cat__Cuisines_North Indian, Fast Food, Mughlai",0.0
+"cat__Cuisines_North Indian, Fast Food, Italian, Chinese, Cafe",0.0
+"cat__Cuisines_North Indian, Italian, Mexican",0.0
+"cat__Cuisines_North Indian, Italian, Continental, Asian",0.0
+"cat__Cuisines_North Indian, Italian, Chinese, Mexican",0.0
+"cat__Cuisines_American, Steak",0.0
+"cat__Cuisines_North Indian, Italian, Chinese, American",0.0
+"cat__Cuisines_North Indian, Italian, Chinese",0.0
+"cat__Cuisines_North Indian, Italian, Asian, South Indian",0.0
+"cat__Cuisines_North Indian, Italian, Asian, American",0.0
+"cat__Cuisines_North Indian, Italian",0.0
+"cat__Cuisines_North Indian, Hyderabadi, Kashmiri, Chinese",0.0
+"cat__Cuisines_North Indian, Hyderabadi",0.0
+"cat__Cuisines_North Indian, Healthy Food, Rajasthani",0.0
+"cat__Cuisines_North Indian, Greek, Mughlai",0.0
+"cat__Cuisines_North Indian, Finger Food, Italian, Chinese",0.0
+cat__City_Lucknow,0.0
+cat__City_Lorn,0.0
+"cat__Cuisines_North Indian, Middle Eastern, Pizza",0.0
+"cat__Cuisines_North Indian, Mexican, Italian, Continental",0.0
+"cat__Cuisines_North Indian, Mexican, Italian",0.0
+"cat__Cuisines_North Indian, Mexican, Chinese, Italian",0.0
+"cat__Cuisines_North Indian, Mediterranean, Continental",0.0
+"cat__Cuisines_North Indian, Mediterranean, Asian, Fast Food",0.0
+"cat__Cuisines_North Indian, Mediterranean, Asian, Continental",0.0
+"cat__Cuisines_North Indian, Mediterranean, Asian, Chinese",0.0
+"cat__Cuisines_North Indian, Mediterranean, Asian, Arabian",0.0
+"cat__Cuisines_North Indian, Mediterranean, Asian",0.0
+"cat__Cuisines_North Indian, Mangalorean, Chinese",0.0
+"cat__Cuisines_North Indian, Maharashtrian",0.0
+"cat__Cuisines_North Indian, Lebanese, Mexican, Asian, Italian, American, European",0.0
+"cat__Cuisines_North Indian, Kashmiri",0.0
+"cat__Cuisines_North Indian, Italian, Parsi, Asian, Kerala",0.0
+"cat__Cuisines_North Indian, Italian, Mexican, Asian",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Seafood",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Raw Meats",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Mangalorean",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Italian",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Fast Food",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Continental, Fast Food",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Continental",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, Bakery",0.0
+"cat__Cuisines_North Indian, Mughlai, Biryani, Bengali",0.0
+"cat__Cuisines_North Indian, Mughlai, Biryani",0.0
+"cat__Cuisines_North Indian, Mughlai, Asian, Continental",0.0
+"cat__Cuisines_North Indian, Mithai, Street Food",0.0
+"cat__Cuisines_North Indian, Mithai, South Indian, Street Food, Fast Food",0.0
+"cat__Cuisines_North Indian, Mithai, South Indian, Street Food, Chinese",0.0
+"cat__Cuisines_North Indian, Mithai, Chinese, Street Food",0.0
+"cat__Cuisines_North Indian, Mithai",0.0
+cat__City_Fernley,0.0
+cat__City_Edinburgh,0.0
+cat__City_East Ballina,0.0
+"cat__Cuisines_American, Seafood, Sushi",0.0
+"cat__Cuisines_North Indian, Rajasthani",0.0
+"cat__Cuisines_North Indian, North Eastern, Continental",0.0
+"cat__Cuisines_North Indian, Mughlai, South Indian, Rajasthani, Street Food",0.0
+"cat__Cuisines_North Indian, Mughlai, South Indian, Chinese",0.0
+"cat__Cuisines_North Indian, Mughlai, South Indian",0.0
+"cat__Cuisines_North Indian, Mughlai, Seafood",0.0
+"cat__Cuisines_North Indian, Mughlai, Lebanese",0.0
+"cat__Cuisines_North Indian, Mughlai, Kashmiri",0.0
+"cat__Cuisines_North Indian, Mughlai, Italian, Chinese",0.0
+"cat__Cuisines_North Indian, Mughlai, Fast Food",0.0
+"cat__Cuisines_North Indian, Mughlai, Continental",0.0
+"cat__Cuisines_North Indian, Mughlai, Chinese, South Indian",0.0
+"cat__Cuisines_American, Seafood, Southern",0.0
+"cat__Cuisines_North Indian, South Indian, Continental, Fast Food",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Street Food, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Street Food",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Mughlai",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Mithai, Fast Food",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Chinese, Fast Food, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Bihari",0.0
+"cat__Cuisines_North Indian, Seafood, South Indian, Italian",0.0
+"cat__Cuisines_North Indian, Seafood, Continental",0.0
+"cat__Cuisines_North Indian, Rajasthani, Asian",0.0
+cat__City_Huskisson,0.0
+cat__City_Hepburn Springs,0.0
+cat__City_Goa,0.0
+cat__City_Forrest,0.0
+"cat__Cuisines_North Indian, Street Food, Chinese, South Indian, Mithai",0.0
+"cat__Cuisines_North Indian, Street Food, Chinese, South Indian",0.0
+"cat__Cuisines_North Indian, Street Food, Chinese",0.0
+"cat__Cuisines_North Indian, Street Food",0.0
+"cat__Cuisines_North Indian, Spanish, Mediterranean",0.0
+"cat__Cuisines_North Indian, South Indian, Street Food, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Street Food, Chinese, Fast Food, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Street Food, Bakery",0.0
+"cat__Cuisines_North Indian, South Indian, Street Food",0.0
+"cat__Cuisines_North Indian, South Indian, Mughlai",0.0
+"cat__Cuisines_North Indian, South Indian, Gujarati, Rajasthani",0.0
+"cat__Cuisines_American, Seafood, Italian, Japanese, Thai",0.0
+"cat__Cuisines_North Indian, South Indian, Fast Food, Street Food, Chinese, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Fast Food, Street Food, Chinese, Desserts, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Fast Food, Street Food, Chinese, Beverages, Mithai",0.0
+"cat__Cuisines_North Indian, South Indian, Fast Food, Street Food, Chinese, Beverages, Desserts, Mithai",0.0
+"cat__Cuisines_Parsi, Iranian",0.0
+cat__Cuisines_Parsi,0.0
+"cat__Cuisines_Pakistani, Indian, Mughlai",0.0
+"cat__Cuisines_Pakistani, Indian",0.0
+"cat__Cuisines_Pakistani, Chinese, Indian, Afghani",0.0
+"cat__Cuisines_Pakistani, Afghani, Indian, Hyderabadi",0.0
+cat__Cuisines_Pakistani,0.0
+cat__Cuisines_Oriya,0.0
+"cat__Cuisines_North Indian, Tibetan",0.0
+"cat__Cuisines_North Indian, Thai, Italian, Chinese, Mexican",0.0
+"cat__Cuisines_North Indian, Thai, Continental",0.0
+"cat__Cuisines_North Indian, Street Food, South Indian, Fast Food, Chinese",0.0
+"cat__Cuisines_North Indian, Street Food, Mughlai",0.0
+"cat__Cuisines_North Indian, Street Food, Mithai",0.0
+"cat__Cuisines_North Indian, Street Food, Fast Food, Chinese, South Indian, Mithai",0.0
+"cat__Cuisines_North Indian, Street Food, Fast Food",0.0
+"cat__Cuisines_Pizza, North Indian, Continental",0.0
+"cat__Cuisines_Pizza, North Indian",0.0
+"cat__Cuisines_Pizza, Mexican, Chinese, Italian",0.0
+"cat__Cuisines_Pizza, Italian, Fast Food",0.0
+"cat__Cuisines_Pizza, Italian, Beverages, Desserts",0.0
+"cat__Cuisines_Asian, Latin American, Vegetarian",0.0
+"cat__Cuisines_Pizza, Grill",0.0
+"cat__Cuisines_Pizza, Fast Food, Chinese",0.0
+"cat__Cuisines_Pizza, Desserts",0.0
+"cat__Cuisines_Pizza, Continental, Beverages",0.0
+"cat__Cuisines_Pizza, Chinese",0.0
+"cat__Cuisines_Pizza, Cafe, Italian",0.0
+"cat__Cuisines_Pizza, Bar Food, Sandwich",0.0
+"cat__Cuisines_Pizza, Bar Food",0.0
+"cat__Cuisines_Asian, Japanese, Sushi",0.0
+"cat__Cuisines_Parsi, North Indian",0.0
+"cat__Cuisines_Salad, Healthy Food, Burger, Italian, Continental, Chinese, North Indian, Beverages",0.0
+"cat__Cuisines_Restaurant Cafe, Turkish, Desserts",0.0
+cat__Cuisines_Restaurant Cafe,0.0
+"cat__Cuisines_Raw Meats, North Indian, Fast Food",0.0
+"cat__Cuisines_Raw Meats, North Indian, Chinese, Fast Food",0.0
+"cat__Cuisines_Raw Meats, North Indian",0.0
+"cat__Cuisines_Raw Meats, Fast Food, North Indian",0.0
+"cat__Cuisines_Raw Meats, Fast Food",0.0
+"cat__Cuisines_Ramen, Japanese",0.0
+"cat__Cuisines_Rajasthani, North Indian",0.0
+cat__Cuisines_Rajasthani,0.0
+cat__Cuisines_Pub Food,0.0
+"cat__Cuisines_Portuguese, African, Lebanese",0.0
+"cat__Cuisines_Portuguese, African",0.0
+"cat__Cuisines_Pizza, Seafood, Steak",0.0
+"cat__Cuisines_Pizza, Sandwich, Vegetarian",0.0
+"cat__Cuisines_Seafood, French",0.0
+"cat__Cuisines_Seafood, Filipino, Asian, European",0.0
+"cat__Cuisines_Seafood, Continental, Goan, Asian, Andhra",0.0
+"cat__Cuisines_Seafood, Continental, European, German",0.0
+"cat__Cuisines_Seafood, Continental, European",0.0
+"cat__Cuisines_Seafood, Chinese, Japanese, Vietnamese, Asian, Thai",0.0
+"cat__Cuisines_Seafood, Chinese, Japanese, Sushi, Thai",0.0
+"cat__Cuisines_Seafood, Chinese",0.0
+"cat__Cuisines_Seafood, Bar Food, Brazilian",0.0
+"cat__Cuisines_Seafood, Asian, Grill, Sushi",0.0
+"cat__Cuisines_Seafood, American, Mediterranean, Japanese",0.0
+"cat__Cuisines_Seafood, African, Sushi",0.0
+"cat__Cuisines_Scottish, Cafe",0.0
+"cat__Cuisines_Sandwich, Sushi, Tapas",0.0
+"cat__Cuisines_Asian, Japanese, Chinese, Thai",0.0
+cat__Cuisines_Sandwich,0.0
+cat__City_Dehradun,0.0
+cat__City_Consort,0.0
+"cat__Cuisines_Asian, Japanese",0.0
+cat__City_Colombo,0.0
+cat__City_Cochrane,0.0
+cat__City_Clatskanie,0.0
+cat__City_Chennai,0.0
+cat__City_Chandigarh,0.0
+cat__City_Cedar Rapids/Iowa City,0.0
+cat__City_Cape Town,0.0
+cat__City_Bras�_lia,0.0
+"cat__Cuisines_Seafood, North Indian",0.0
+"cat__Cuisines_Seafood, Mediterranean",0.0
+"cat__Cuisines_Seafood, Kiwi",0.0
+"cat__Cuisines_Seafood, Japanese, Sushi",0.0
+"cat__Cuisines_Seafood, Italian",0.0
+"cat__Cuisines_Asian, Indonesian, Western",0.0
+"cat__Cuisines_South Indian, Chinese, Fast Food, Mithai",0.0
+"cat__Cuisines_South Indian, Chinese, Fast Food",0.0
+"cat__Cuisines_South Indian, Chinese, Continental, Italian, North Indian",0.0
+"cat__Cuisines_South Indian, Chettinad, North Indian, Chinese",0.0
+"cat__Cuisines_South Indian, Chettinad, North Indian",0.0
+"cat__Cuisines_South Indian, Chettinad",0.0
+"cat__Cuisines_South Indian, Biryani",0.0
+"cat__Cuisines_South Indian, Andhra",0.0
+cat__Cuisines_South American,0.0
+"cat__Cuisines_Singaporean, Australian, German",0.0
+"cat__Cuisines_Seafood, Tapas, Bar Food",0.0
+"cat__Cuisines_Asian, European, Seafood",0.0
+"cat__Cuisines_Seafood, South Indian, Andhra, Hyderabadi, Goan",0.0
+cat__City_Dicky Beach,0.0
+"cat__Cuisines_Asian, European",0.0
+cat__Cuisines_Southern,0.0
+"cat__Cuisines_South Indian, Street Food, Mithai",0.0
+"cat__Cuisines_South Indian, Street Food, Desserts",0.0
+"cat__Cuisines_Asian, Continental, Italian, North Indian",0.0
+"cat__Cuisines_South Indian, North Indian, Fast Food",0.0
+"cat__Cuisines_South Indian, North Indian, Chinese, Street Food, Fast Food",0.0
+"cat__Cuisines_South Indian, North Indian, Chinese, Mughlai",0.0
+"cat__Cuisines_South Indian, North Indian, Chinese, Fast Food, Street Food, Mithai",0.0
+"cat__Cuisines_South Indian, North Indian, Chinese, Fast Food",0.0
+"cat__Cuisines_South Indian, Kerala",0.0
+"cat__Cuisines_South Indian, Fast Food, Street Food",0.0
+"cat__Cuisines_South Indian, Fast Food, Chinese",0.0
+"cat__Cuisines_South Indian, Fast Food",0.0
+"cat__Cuisines_South Indian, Desserts, Beverages",0.0
+"cat__Cuisines_South Indian, Desserts",0.0
+"cat__Cuisines_South Indian, Chinese, Street Food, Mithai",0.0
+"cat__Cuisines_Street Food, Chinese, North Indian, Mithai",0.0
+"cat__Cuisines_Street Food, Chinese, North Indian",0.0
+"cat__Cuisines_Street Food, Chinese, Mithai",0.0
+"cat__Cuisines_Street Food, Chinese",0.0
+"cat__Cuisines_Street Food, Burger, Desserts, Italian, Pizza, North Indian, European, Finger Food",0.0
+"cat__Cuisines_Street Food, Burger, American, Finger Food, German",0.0
+"cat__Cuisines_Street Food, Beverages",0.0
+"cat__Cuisines_Street Food, Bakery",0.0
+"cat__Cuisines_Steak, Tapas, Bar Food",0.0
+"cat__Cuisines_Steak, Seafood, Grill",0.0
+"cat__Cuisines_Steak, Scottish, British",0.0
+"cat__Cuisines_Steak, BBQ",0.0
+"cat__Cuisines_Steak, American",0.0
+cat__Cuisines_Sri Lankan,0.0
+"cat__Cuisines_Spanish, Tapas",0.0
+"cat__Cuisines_Spanish, Italian",0.0
+"cat__Cuisines_Street Food, South Indian, Mithai",0.0
+"cat__Cuisines_Street Food, South Indian, Chinese",0.0
+"cat__Cuisines_Street Food, South Indian",0.0
+"cat__Cuisines_Street Food, North Indian, South Indian, Mithai",0.0
+"cat__Cuisines_Street Food, North Indian, South Indian, Chinese, Mithai",0.0
+"cat__Cuisines_Street Food, North Indian, South Indian, Chinese",0.0
+"cat__Cuisines_Street Food, North Indian, Mithai",0.0
+"cat__Cuisines_Street Food, North Indian",0.0
+"cat__Cuisines_Street Food, Mughlai",0.0
+"cat__Cuisines_Street Food, Mithai",0.0
+"cat__Cuisines_Street Food, Fast Food, North Indian",0.0
+"cat__Cuisines_Street Food, Fast Food, Chinese, South Indian, North Indian",0.0
+"cat__Cuisines_Street Food, Fast Food, Beverages",0.0
+"cat__Cuisines_Street Food, Desserts",0.0
+"cat__Cuisines_Street Food, Continental, South Indian, North Indian, Chinese",0.0
+"cat__Cuisines_Street Food, Continental, Burger, Grill",0.0
+cat__Country Code_191,0.0
+"cat__Cuisines_Thai, Japanese",0.0
+"cat__Cuisines_Thai, European, Mexican, North Indian, Chinese, Cafe",0.0
+"cat__Cuisines_Thai, Chinese, Seafood",0.0
+"cat__Cuisines_Thai, Chinese, Japanese",0.0
+"cat__Cuisines_Thai, Chinese, Asian",0.0
+"cat__Cuisines_Thai, Asian",0.0
+"cat__Cuisines_Asian, Continental, Fast Food",0.0
+"cat__Cuisines_Tex-Mex, American",0.0
+"cat__Cuisines_Tea, Modern Australian",0.0
+"cat__Cuisines_Tea, Cafe",0.0
+cat__Cuisines_Tapas,0.0
+"cat__Cuisines_Taiwanese, Street Food",0.0
+cat__City_Boise,0.0
+cat__City_Bogor,0.0
+cat__City_Agra,0.0
+cat__City_Abu Dhabi,0.0
+"cat__Cuisines_American, Seafood",0.0
+"cat__Cuisines_American, Sandwich, Tea",0.0
+cat__Country Code_14,0.0
+"cat__Cuisines_World Cuisine, Patisserie, Cafe",0.0
+"cat__Cuisines_World Cuisine, Mexican, Italian",0.0
+"cat__Cuisines_Western, Fusion, Fast Food",0.0
+"cat__Cuisines_Western, Asian, Cafe",0.0
+"cat__Cuisines_Vietnamese, Fish and Chips",0.0
+cat__Cuisines_Vietnamese,0.0
+"cat__Cuisines_Asian, Continental",0.0
+cat__Cuisines_Turkish Pizza,0.0
+"cat__Cuisines_Asian, Chinese, Vegetarian",0.0
+"cat__Cuisines_Tibetan, Nepalese",0.0
+"cat__Cuisines_Tibetan, Fast Food",0.0
+"cat__Cuisines_American, Seafood, Cajun",0.0
