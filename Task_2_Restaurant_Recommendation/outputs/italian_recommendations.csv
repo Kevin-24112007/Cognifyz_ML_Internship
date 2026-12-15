@@ -1,0 +1,11 @@
+Restaurant Name,City,Cuisines,Price range,Aggregate rating,Votes,Similarity Score
+Amalfi,New Delhi,Italian,3,3.9,484,1.0
+28 Capri Italy,New Delhi,Italian,3,3.9,245,1.0
+Summer House Cafe,New Delhi,"Italian, Continental",3,4.1,1823,0.7030890451229538
+Roadhouse Cafe,New Delhi,"Continental, Italian",3,4.1,68,0.7030890451229538
+Fig & Maple,New Delhi,"Continental, Italian",3,3.8,42,0.7030890451229538
+The Drunk House,New Delhi,"North Indian, Italian, Chinese",3,4.2,289,0.6941724527888202
+Circus,New Delhi,"North Indian, Chinese, Italian",3,4.0,489,0.6941724527888202
+Bell Pepperz,New Delhi,"Chinese, Italian, North Indian",3,3.9,492,0.6941724527888202
+Cafe 27,New Delhi,"North Indian, Chinese, Italian",3,3.6,455,0.6941724527888202
+The Coffee Shop,New Delhi,"Cafe, Italian",3,4.4,326,0.6935063366996435
